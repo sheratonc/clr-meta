@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">How clr-meta reads a method</title>
+  <desc id="d">From data directory 14 of sample.dll to the CLI header, the BSJB metadata root, the stream headers, MethodDef row 4 in the table stream and its signature blob 00 02 08 08 08.</desc>
+  <style>
+    text { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .flow { fill: none; stroke-dasharray: 2 10; stroke-linecap: round; animation: flow 1.3s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    .fade { opacity: 0; animation: fade 0.6s ease-out forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .flow { animation: none; } .fade { animation: none; opacity: 1; } }
+  </style>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1c2128"/></pattern>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#56d4dd"/><stop offset="0.6" stop-color="#56d4dd" stop-opacity="0.35"/><stop offset="1" stop-color="#56d4dd" stop-opacity="0"/></linearGradient>
+    <clipPath id="card"><rect width="1200" height="640" rx="16"/></clipPath>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="640" fill="#0d1117"/>
+    <rect width="1200" height="640" fill="url(#dots)"/>
+    <rect width="1200" height="3" fill="url(#edge)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="638.5" rx="15.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <text x="40" y="48" font-size="13" fill="#56d4dd" text-anchor="start" letter-spacing="2" xml:space="preserve">HOW CLR-META READS A METHOD · Sample.Calculator::Add in sample.dll</text>
+  <text x="40" y="76" font-size="13" fill="#8b949e" text-anchor="start" xml:space="preserve">Five hops from the PE header to a decoded signature. Every value is from the test fixture;</text>
+  <text x="40" y="96" font-size="13" fill="#8b949e" text-anchor="start" xml:space="preserve">the same walk works on any managed PE file, without loading it.</text>
+  <g class="fade" style="animation-delay: 0.10s">
+  <rect x="40" y="120" width="250" height="128" rx="8" fill="#161b22" stroke="#ffa657"/>
+  <rect x="40" y="120" width="250" height="28" rx="8" fill="#ffa657" fill-opacity="0.14"/>
+  <text x="52" y="139" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="700" xml:space="preserve">PE optional header</text>
+  <text x="52" y="170" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">data directory</text>
+  <text x="278" y="170" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">14 (CLR)</text>
+  <text x="52" y="191" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">RVA</text>
+  <text x="278" y="191" font-size="11.5" fill="#79c0ff" text-anchor="end" xml:space="preserve">0x00002008</text>
+  <text x="52" y="212" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">size</text>
+  <text x="278" y="212" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">72 bytes</text>
+  <text x="52" y="233" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">section</text>
+  <text x="278" y="233" font-size="11.5" fill="#ffa657" text-anchor="end" xml:space="preserve">.text</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.30s">
+  <rect x="350" y="120" width="300" height="149" rx="8" fill="#161b22" stroke="#e3b341"/>
+  <rect x="350" y="120" width="300" height="28" rx="8" fill="#e3b341" fill-opacity="0.14"/>
+  <text x="362" y="139" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="700" xml:space="preserve">CLI header (IMAGE_COR20_HEADER)</text>
+  <text x="362" y="170" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">runtime version</text>
+  <text x="638" y="170" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">2.5</text>
+  <text x="362" y="191" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">flags</text>
+  <text x="638" y="191" font-size="11.5" fill="#e3b341" text-anchor="end" xml:space="preserve">0x00000009</text>
+  <text x="362" y="212" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve"></text>
+  <text x="638" y="212" font-size="11.5" fill="#e3b341" text-anchor="end" xml:space="preserve">IL-only, strong-name signed</text>
+  <text x="362" y="233" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">MetaData RVA</text>
+  <text x="638" y="233" font-size="11.5" fill="#79c0ff" text-anchor="end" xml:space="preserve">0x00002604</text>
+  <text x="362" y="254" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">MetaData size</text>
+  <text x="638" y="254" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">8268 bytes</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.50s">
+  <rect x="710" y="120" width="250" height="128" rx="8" fill="#161b22" stroke="#7ee787"/>
+  <rect x="710" y="120" width="250" height="28" rx="8" fill="#7ee787" fill-opacity="0.14"/>
+  <text x="722" y="139" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="700" xml:space="preserve">Metadata root</text>
+  <text x="722" y="170" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">signature</text>
+  <text x="948" y="170" font-size="11.5" fill="#7ee787" text-anchor="end" xml:space="preserve">BSJB</text>
+  <text x="722" y="191" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">file offset</text>
+  <text x="948" y="191" font-size="11.5" fill="#79c0ff" text-anchor="end" xml:space="preserve">0x804</text>
+  <text x="722" y="212" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">version</text>
+  <text x="948" y="212" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">v4.0.30319</text>
+  <text x="722" y="233" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">streams</text>
+  <text x="948" y="233" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">5</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.70s">
+  <rect x="40" y="330" width="250" height="149" rx="8" fill="#161b22" stroke="#d2a8ff"/>
+  <rect x="40" y="330" width="250" height="28" rx="8" fill="#d2a8ff" fill-opacity="0.14"/>
+  <text x="52" y="349" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="700" xml:space="preserve">Stream headers</text>
+  <text x="52" y="380" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">#~</text>
+  <text x="278" y="380" font-size="11.5" fill="#79c0ff" text-anchor="end" xml:space="preserve">0x0000006c · 3564</text>
+  <text x="52" y="401" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">#Strings</text>
+  <text x="278" y="401" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">0x00000e58 · 2868</text>
+  <text x="52" y="422" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">#US</text>
+  <text x="278" y="422" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">0x0000198c · 176</text>
+  <text x="52" y="443" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">#GUID</text>
+  <text x="278" y="443" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">0x00001a3c · 16</text>
+  <text x="52" y="464" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">#Blob</text>
+  <text x="278" y="464" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">0x00001a4c · 1536</text>
+  </g>
+  <g class="fade" style="animation-delay: 0.90s">
+  <rect x="350" y="330" width="300" height="170" rx="8" fill="#161b22" stroke="#56d4dd"/>
+  <rect x="350" y="330" width="300" height="28" rx="8" fill="#56d4dd" fill-opacity="0.14"/>
+  <text x="362" y="349" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="700" xml:space="preserve">#~ MethodDef row 4 (14 bytes)</text>
+  <text x="362" y="380" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">RVA</text>
+  <text x="638" y="380" font-size="11.5" fill="#79c0ff" text-anchor="end" xml:space="preserve">0x0000206f</text>
+  <text x="362" y="401" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">ImplFlags</text>
+  <text x="638" y="401" font-size="11.5" fill="#c9d1d9" text-anchor="end" xml:space="preserve">0x0000</text>
+  <text x="362" y="422" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">Flags</text>
+  <text x="638" y="422" font-size="11.5" fill="#e3b341" text-anchor="end" xml:space="preserve">0x0096 public static</text>
+  <text x="362" y="443" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">Name</text>
+  <text x="638" y="443" font-size="11.5" fill="#7ee787" text-anchor="end" xml:space="preserve">#Strings[0x1b5] Add</text>
+  <text x="362" y="464" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">Signature</text>
+  <text x="638" y="464" font-size="11.5" fill="#f778ba" text-anchor="end" xml:space="preserve">#Blob[0x3dc]</text>
+  <text x="362" y="485" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">ParamList</text>
+  <text x="638" y="485" font-size="11.5" fill="#7ee787" text-anchor="end" xml:space="preserve">Param rows 1, 2: a, b</text>
+  </g>
+  <g class="fade" style="animation-delay: 1.10s">
+  <rect x="710" y="330" width="450" height="190" rx="8" fill="#161b22" stroke="#f778ba"/>
+  <rect x="710" y="330" width="450" height="28" rx="8" fill="#f778ba" fill-opacity="0.14"/>
+  <text x="722" y="349" font-size="12" fill="#e6edf3" text-anchor="start" font-weight="700" xml:space="preserve">#Blob[0x3dc]: method signature</text>
+  <rect x="730" y="374" width="72" height="40" rx="6" fill="#f778ba" fill-opacity="0.16" stroke="#f778ba" stroke-opacity="0.6"/>
+  <text x="766" y="400" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="700" xml:space="preserve">00</text>
+  <text x="766" y="432" font-size="11" fill="#f778ba" text-anchor="middle" xml:space="preserve">DEFAULT</text>
+  <text x="766" y="449" font-size="10.5" fill="#8b949e" text-anchor="middle" xml:space="preserve">no this</text>
+  <rect x="814" y="374" width="72" height="40" rx="6" fill="#f778ba" fill-opacity="0.16" stroke="#f778ba" stroke-opacity="0.6"/>
+  <text x="850" y="400" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="700" xml:space="preserve">02</text>
+  <text x="850" y="432" font-size="11" fill="#f778ba" text-anchor="middle" xml:space="preserve">count</text>
+  <text x="850" y="449" font-size="10.5" fill="#8b949e" text-anchor="middle" xml:space="preserve">2 params</text>
+  <rect x="898" y="374" width="72" height="40" rx="6" fill="#f778ba" fill-opacity="0.16" stroke="#f778ba" stroke-opacity="0.6"/>
+  <text x="934" y="400" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="700" xml:space="preserve">08</text>
+  <text x="934" y="432" font-size="11" fill="#f778ba" text-anchor="middle" xml:space="preserve">I4</text>
+  <text x="934" y="449" font-size="10.5" fill="#8b949e" text-anchor="middle" xml:space="preserve">returns int32</text>
+  <rect x="982" y="374" width="72" height="40" rx="6" fill="#f778ba" fill-opacity="0.16" stroke="#f778ba" stroke-opacity="0.6"/>
+  <text x="1018" y="400" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="700" xml:space="preserve">08</text>
+  <text x="1018" y="432" font-size="11" fill="#f778ba" text-anchor="middle" xml:space="preserve">I4</text>
+  <text x="1018" y="449" font-size="10.5" fill="#8b949e" text-anchor="middle" xml:space="preserve">a: int32</text>
+  <rect x="1066" y="374" width="72" height="40" rx="6" fill="#f778ba" fill-opacity="0.16" stroke="#f778ba" stroke-opacity="0.6"/>
+  <text x="1102" y="400" font-size="16" fill="#e6edf3" text-anchor="middle" font-weight="700" xml:space="preserve">08</text>
+  <text x="1102" y="432" font-size="11" fill="#f778ba" text-anchor="middle" xml:space="preserve">I4</text>
+  <text x="1102" y="449" font-size="10.5" fill="#8b949e" text-anchor="middle" xml:space="preserve">b: int32</text>
+  <text x="722" y="480" font-size="11.5" fill="#8b949e" text-anchor="start" xml:space="preserve">with names from Param, flags from MethodDef:</text>
+  <text x="722" y="503" font-size="13" fill="#7ee787" text-anchor="start" font-weight="700" xml:space="preserve">public static int32 Add(int32 a, int32 b)</text>
+  </g>
+  <path class="flow" style="animation-delay: 0.20s" d="M290 198H346" stroke="#ffa657" stroke-width="2" marker-end="url(#arrow)"/>
+  <path class="flow" style="animation-delay: 0.40s" d="M650 240H706" stroke="#e3b341" stroke-width="2" marker-end="url(#arrow)"/>
+  <path class="flow" style="animation-delay: 0.60s" d="M835 248V272H165V326" stroke="#7ee787" stroke-width="2" marker-end="url(#arrow)"/>
+  <path class="flow" style="animation-delay: 0.80s" d="M290 376H346" stroke="#d2a8ff" stroke-width="2" marker-end="url(#arrow)"/>
+  <path class="flow" style="animation-delay: 1.00s" d="M650 460H706" stroke="#f778ba" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="40" y="572" font-size="12" fill="#8b949e" text-anchor="start" xml:space="preserve">The table stream holds 467 rows in 30 tables; MethodDef has 63 rows of 14 bytes. Column widths depend on row counts</text>
+  <text x="40" y="592" font-size="12" fill="#8b949e" text-anchor="start" xml:space="preserve">and heap sizes: an index is 2 bytes until its table (or, for a coded index, the largest table it can point to) outgrows</text>
+  <text x="40" y="612" font-size="12" fill="#8b949e" text-anchor="start" xml:space="preserve">the bits left after the tag. clr-meta sizes every column the way System.Reflection.Metadata does.</text>
+</svg>

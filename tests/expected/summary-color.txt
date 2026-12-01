@@ -1,0 +1,58 @@
+[1msample.dll[0m: .NET assembly [32msample, Version=1.2.0.0, Culture=neutral, PublicKeyToken=929b54a689e39587[0m
+[1mPE[0m
+  machine          : x86 (PE32), DLL
+  CLR header       : data directory 14, RVA [36m0x00002008[0m (72 bytes, in .text)
+[1mCLR header[0m
+  runtime version  : 2.5
+  flags            : 0x00000009 ([33mIL-only, strong-name signed[0m)
+  entry point      : [2mnone[0m
+  metadata         : RVA [36m0x00002604[0m (8268 bytes)
+  resources        : [2m-[0m
+  strong name sig  : RVA [36m0x00004650[0m (128 bytes)
+  vtable fixups    : [2m-[0m
+  native header    : [2m-[0m
+[1mMetadata root[0m
+  signature        : [32mBSJB[0m at file offset [36m0x804[0m
+  version          : v4.0.30319 (format 1.1)
+  module           : sample.dll
+  mvid             : e73852a3-1316-40ba-bdb8-68c0ae68a6e1
+[1mStreams (5)[0m
+[2m  name           offset        size[0m
+  [35m#~           [0m[36m0x0000006c[0m        3564
+  [35m#Strings     [0m[36m0x00000e58[0m        2868
+  [35m#US          [0m[36m0x0000198c[0m         176
+  [35m#GUID        [0m[36m0x00001a3c[0m          16
+  [35m#Blob        [0m[36m0x00001a4c[0m        1536
+[1mTables (#~ 2.0, heap sizes 0x00: 2-byte #Strings, 2-byte #GUID, 2-byte #Blob indexes)[0m
+[2m  id  table                      rows  row size[0m
+  [2m00[0m  Module                        1        10
+  [2m01[0m  TypeRef                      60         6
+  [2m02[0m  TypeDef                      27        14
+  [2m04[0m  Field                        40         6
+  [2m06[0m  MethodDef                    63        14
+  [2m08[0m  Param                        49         6
+  [2m09[0m  InterfaceImpl                 7         4
+  [2m0a[0m  MemberRef                    71         6
+  [2m0b[0m  Constant                     11         6
+  [2m0c[0m  CustomAttribute              39         6
+  [2m0e[0m  DeclSecurity                  1         6
+  [2m0f[0m  ClassLayout                   3         8
+  [2m10[0m  FieldLayout                   3         6
+  [2m11[0m  StandAloneSig                10         2
+  [2m12[0m  EventMap                      1         4
+  [2m14[0m  Event                         1         6
+  [2m15[0m  PropertyMap                   7         4
+  [2m17[0m  Property                      9         6
+  [2m18[0m  MethodSemantics              12         6
+  [2m19[0m  MethodImpl                    7         6
+  [2m1a[0m  ModuleRef                     2         2
+  [2m1b[0m  TypeSpec                     18         2
+  [2m1c[0m  ImplMap                       2         8
+  [2m1d[0m  FieldRVA                      1         6
+  [2m20[0m  Assembly                      1        22
+  [2m23[0m  AssemblyRef                   1        20
+  [2m29[0m  NestedClass                   5         4
+  [2m2a[0m  GenericParam                 10         8
+  [2m2b[0m  MethodSpec                    2         4
+  [2m2c[0m  GenericParamConstraint        3         4
+  [2m467 rows in 30 tables[0m

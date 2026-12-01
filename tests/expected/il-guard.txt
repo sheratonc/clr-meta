@@ -1,0 +1,47 @@
+.method public static string Guard(class [mscorlib]System.Func`1<int32> f)
+  // Sample.Native.Errors::Guard, token 0x06000029, RVA 0x000022f8
+  // MethodDef row 41: name #Strings[0x242], signature #Blob[0x47c] = 00 01 0e 15 12 6d 01 08, params from Param row 38
+  // fat header (12 bytes), flags 0x01b, 91 bytes of IL, 3 exception clauses (small format)
+  .maxstack 2
+  .locals init (int32 V_0, string V_1, class [mscorlib]System.DivideByZeroException V_2)  // 0x11000007
+  IL_0000:  ldarg.0
+  IL_0001:  callvirt     instance !0 class [mscorlib]System.Func`1<int32>::Invoke()
+  IL_0006:  stloc.0
+  IL_0007:  ldloca.s     V_0
+  IL_0009:  call         instance string [mscorlib]System.Int32::ToString()
+  IL_000e:  stloc.1
+  IL_000f:  leave.s      IL_0059
+  IL_0011:  isinst       [mscorlib]System.DivideByZeroException
+  IL_0016:  dup
+  IL_0017:  brtrue.s     IL_001d
+  IL_0019:  pop
+  IL_001a:  ldc.i4.0
+  IL_001b:  br.s         IL_002f
+  IL_001d:  stloc.2
+  IL_001e:  ldloc.2
+  IL_001f:  callvirt     instance string [mscorlib]System.Exception::get_Message()
+  IL_0024:  callvirt     instance int32 [mscorlib]System.String::get_Length()
+  IL_0029:  ldc.i4.0
+  IL_002a:  cgt
+  IL_002c:  ldc.i4.0
+  IL_002d:  cgt.un
+  IL_002f:  endfilter
+  IL_0031:  pop
+  IL_0032:  ldstr        "filtered: "
+  IL_0037:  ldloc.2
+  IL_0038:  callvirt     instance string [mscorlib]System.Exception::get_Message()
+  IL_003d:  call         string [mscorlib]System.String::Concat(string, string)
+  IL_0042:  stloc.1
+  IL_0043:  leave.s      IL_0059
+  IL_0045:  pop
+  IL_0046:  ldstr        "invalid"
+  IL_004b:  stloc.1
+  IL_004c:  leave.s      IL_0059
+  IL_004e:  ldstr        "done ✓ \"quoted\"\ttabbed"
+  IL_0053:  call         void [mscorlib]System.Console::WriteLine(string)
+  IL_0058:  endfinally
+  IL_0059:  ldloc.1
+  IL_005a:  ret
+  .try IL_0000 to IL_0011 filter IL_0011 handler IL_0031 to IL_0045
+  .try IL_0000 to IL_0011 catch [mscorlib]System.InvalidOperationException handler IL_0045 to IL_004e
+  .try IL_0000 to IL_004e finally handler IL_004e to IL_0059

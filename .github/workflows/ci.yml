@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    name: test (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup update stable --no-self-update && rustup default stable
+      - run: cargo test --all-targets
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup update stable --no-self-update && rustup default stable && rustup component add clippy rustfmt
+      - run: cargo fmt --check
+      - run: cargo clippy --all-targets -- -D warnings
+
+  accuracy:
+    name: accuracy (System.Reflection.Metadata)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - run: rustup update stable --no-self-update && rustup default stable
+      - run: cargo build --release
+      - name: Signature vectors
+        run: python ci/compare.py vectors
+      - name: Framework, GAC and shared framework assemblies
+        shell: pwsh
+        run: |
+          $shared = Join-Path (Split-Path (Get-Command dotnet).Source) 'shared'
+          python ci/compare.py run --il tests/fixtures `
+            "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319" `
+            "$env:WINDIR\Microsoft.NET\assembly\GAC_MSIL" `
+            "$shared\Microsoft.NETCore.App"

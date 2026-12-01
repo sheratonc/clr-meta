@@ -1,0 +1,20 @@
+.method public static int32 Protected(int32 x)
+  // Edge.Shapes::Protected, token 0x06000009, RVA 0x000020a4
+  // MethodDef row 9: name #Strings[0x182], signature #Blob[0x84] = 00 01 08 08, params from Param row 11
+  // fat header (12 bytes), flags 0x01b, 14 bytes of IL, 2 exception clauses (small format)
+  .maxstack 2
+  .locals init (int32 V_0)  // 0x11000003
+  IL_0000:  ldarg.0
+  IL_0001:  ldc.i4.0
+  IL_0002:  div
+  IL_0003:  stloc.0
+  IL_0004:  leave.s      IL_000c
+  IL_0006:  endfinally
+  IL_0007:  pop
+  IL_0008:  ldc.i4.m1
+  IL_0009:  stloc.0
+  IL_000a:  leave.s      IL_000c
+  IL_000c:  ldloc.0
+  IL_000d:  ret
+  .try IL_0000 to IL_0006 fault handler IL_0006 to IL_0007
+  .try IL_0000 to IL_0007 catch [mscorlib]System.DivideByZeroException handler IL_0007 to IL_000c

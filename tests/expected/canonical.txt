@@ -1,0 +1,367 @@
+cor20 2.5 flags 0x00000009 entry 0x00000000
+metadata v4.0.30319
+rows 00 Module 1
+rows 01 TypeRef 60
+rows 02 TypeDef 27
+rows 04 Field 40
+rows 06 MethodDef 63
+rows 08 Param 49
+rows 09 InterfaceImpl 7
+rows 0a MemberRef 71
+rows 0b Constant 11
+rows 0c CustomAttribute 39
+rows 0e DeclSecurity 1
+rows 0f ClassLayout 3
+rows 10 FieldLayout 3
+rows 11 StandAloneSig 10
+rows 12 EventMap 1
+rows 14 Event 1
+rows 15 PropertyMap 7
+rows 17 Property 9
+rows 18 MethodSemantics 12
+rows 19 MethodImpl 7
+rows 1a ModuleRef 2
+rows 1b TypeSpec 18
+rows 1c ImplMap 2
+rows 1d FieldRVA 1
+rows 20 Assembly 1
+rows 23 AssemblyRef 1
+rows 29 NestedClass 5
+rows 2a GenericParam 10
+rows 2b MethodSpec 2
+rows 2c GenericParamConstraint 3
+module sample.dll
+assembly sample 1.2.0.0 neutral flags 0x00000001 hash 0x00008004 key 00240000048000009400000006020000002400005253413100040000010001003909936eff2dad2b7a1dad4fccff7e66169f1c1f739e3933edd21057174a5489d3993ecc24eefc690a2d358ed3a5f31699a27f17cb5a6963c50ceba341d461e8af0a2c6d6a4e0250e385c0e7fd05aa930928b7454887adcc75b393556c292feac614f5ce20ca97c1826961112f07c1c42b8954eb40744d3f4ce60808d40119be
+assemblyref 1 mscorlib 4.0.0.0 neutral flags 0x00000000 key b77a5c561934e089
+moduleref 1 kernel32.dll
+moduleref 2 user32.dll
+typeref 1 [mscorlib]System.Runtime.CompilerServices.CompilationRelaxationsAttribute
+typeref 2 [mscorlib]System.Runtime.CompilerServices.RuntimeCompatibilityAttribute
+typeref 3 [mscorlib]System.Diagnostics.DebuggableAttribute
+typeref 4 [mscorlib]System.Diagnostics.DebuggableAttribute/DebuggingModes
+typeref 5 [mscorlib]System.Security.Permissions.SecurityAction
+typeref 6 [mscorlib]System.Security.Permissions.SecurityPermissionAttribute
+typeref 7 [mscorlib]System.Security.UnverifiableCodeAttribute
+typeref 8 [mscorlib]System.Runtime.CompilerServices.CompilerGeneratedAttribute
+typeref 9 [mscorlib]System.Attribute
+typeref 10 [mscorlib]System.AttributeTargets
+typeref 11 [mscorlib]System.AttributeUsageAttribute
+typeref 12 [mscorlib]System.Object
+typeref 13 [mscorlib]System.Runtime.CompilerServices.IsVolatile
+typeref 14 [mscorlib]System.Runtime.CompilerServices.IsReadOnlyAttribute
+typeref 15 [mscorlib]System.Runtime.InteropServices.InAttribute
+typeref 16 [mscorlib]System.ArgIterator
+typeref 17 [mscorlib]System.EventHandler
+typeref 18 [mscorlib]System.ValueType
+typeref 19 [mscorlib]System.FlagsAttribute
+typeref 20 [mscorlib]System.Enum
+typeref 21 [mscorlib]System.MulticastDelegate
+typeref 22 [mscorlib]System.IAsyncResult
+typeref 23 [mscorlib]System.AsyncCallback
+typeref 24 [mscorlib]System.Type
+typeref 25 [mscorlib]System.Runtime.CompilerServices.FixedBufferAttribute
+typeref 26 [mscorlib]System.Runtime.CompilerServices.UnsafeValueTypeAttribute
+typeref 27 [mscorlib]System.Func`1
+typeref 28 [mscorlib]System.DivideByZeroException
+typeref 29 [mscorlib]System.InvalidOperationException
+typeref 30 [mscorlib]System.Reflection.DefaultMemberAttribute
+typeref 31 [mscorlib]System.IComparable`1
+typeref 32 [mscorlib]System.Collections.Generic.Dictionary`2
+typeref 33 [mscorlib]System.Collections.Generic.List`1
+typeref 34 [mscorlib]System.Func`2
+typeref 35 [mscorlib]System.Runtime.CompilerServices.IteratorStateMachineAttribute
+typeref 36 [mscorlib]System.Collections.Generic.IEnumerable`1
+typeref 37 [mscorlib]System.Collections.Generic.KeyValuePair`2
+typeref 38 [mscorlib]System.IDisposable
+typeref 39 [mscorlib]System.Collections.IEnumerator
+typeref 40 [mscorlib]System.Collections.Generic.IEnumerator`1
+typeref 41 [mscorlib]System.Collections.IEnumerable
+typeref 42 [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection
+typeref 43 [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator
+typeref 44 [mscorlib]System.Diagnostics.DebuggerHiddenAttribute
+typeref 45 [mscorlib]System.Runtime.InteropServices.UnmanagedType
+typeref 46 [mscorlib]System.RuntimeArgumentHandle
+typeref 47 [mscorlib]System.TypedReference
+typeref 48 [mscorlib]System.Int32
+typeref 49 [mscorlib]System.Delegate
+typeref 50 [mscorlib]System.Threading.Interlocked
+typeref 51 [mscorlib]System.String
+typeref 52 [mscorlib]System.EventArgs
+typeref 53 [mscorlib]System.Array
+typeref 54 [mscorlib]System.Byte
+typeref 55 [mscorlib]System.Runtime.CompilerServices.RuntimeHelpers
+typeref 56 [mscorlib]System.RuntimeFieldHandle
+typeref 57 [mscorlib]System.Exception
+typeref 58 [mscorlib]System.Console
+typeref 59 [mscorlib]System.Environment
+typeref 60 [mscorlib]System.NotSupportedException
+typedef 1 0x00000000 <Module> extends -
+typedef 2 0x00100100 Microsoft.CodeAnalysis.EmbeddedAttribute extends [mscorlib]System.Attribute
+  method 1 0x1886 0x0000 0x00002050 instance void .ctor()
+typedef 3 0x00100100 System.Runtime.CompilerServices.IsUnmanagedAttribute extends [mscorlib]System.Attribute
+  method 2 0x1886 0x0000 0x00002058 instance void .ctor()
+typedef 4 0x00100100 System.Runtime.CompilerServices.RefSafetyRulesAttribute extends [mscorlib]System.Attribute
+  field 1 0x0026 int32 Version
+  method 3 0x1886 0x0000 0x00002060 instance void .ctor(int32)
+typedef 5 0x00100181 Sample.Calculator extends [mscorlib]System.Object
+  field 2 0x8056 float64 Pi
+  field 3 0x8056 string Name
+  field 4 0x0011 int32 s_calls
+  field 5 0x0016 int32 modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile) Pending
+  method 4 0x0096 0x0000 0x0000206f int32 Add(int32 a, int32 b)
+  method 5 0x0096 0x0000 0x00002080 int64 Scale(int64 value, int32 factor)
+  method 6 0x0896 0x0000 0x00002086 int32& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) get_Calls()
+  method 7 0x0096 0x0000 0x00002090 vararg int32 Sum(int32 count)
+  method 8 0x0096 0x0000 0x000020c5 int32 SumOfThree()
+  method 9 0x0096 0x0000 0x000020d0 string Classify(int32 n)
+  property 1 0x0000 int32& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) Calls()
+typedef 6 0x001000a1 Sample.IShape extends -
+  method 10 0x0dc6 0x0000 0x00000000 instance float64 get_Area()
+  method 11 0x05c6 0x0000 0x00000000 instance string Describe(valuetype Sample.Point& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) origin)
+  property 2 0x0000 instance float64 Area()
+typedef 7 0x00100081 Sample.Shape extends [mscorlib]System.Object
+  field 6 0x0001 class [mscorlib]System.EventHandler Changed
+  method 12 0x0886 0x0000 0x0000211c instance void add_Changed(class [mscorlib]System.EventHandler value)
+  method 13 0x0886 0x0000 0x00002154 instance void remove_Changed(class [mscorlib]System.EventHandler value)
+  method 14 0x0dc6 0x0000 0x00000000 instance float64 get_Area()
+  method 15 0x01c6 0x0000 0x0000218c instance string Describe(valuetype Sample.Point& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) origin)
+  method 16 0x0084 0x0000 0x000021c4 instance void OnChanged()
+  method 17 0x1884 0x0000 0x000021dc instance void .ctor()
+  property 3 0x0000 instance float64 Area()
+  event 1 0x0000 [mscorlib]System.EventHandler Changed
+typedef 8 0x00100101 Sample.Circle extends Sample.Shape
+  field 7 0x0021 float64 _radius
+  field 8 0x0021 float64 <Radius>k__BackingField
+  field 9 0x8051 float64 Pi
+  method 18 0x1886 0x0000 0x000021e4 instance void .ctor(float64 radius)
+  method 19 0x08c6 0x0000 0x000021f3 instance float64 get_Area()
+  method 20 0x0886 0x0000 0x0000220c instance float64 get_Radius()
+  method 21 0x0886 0x0000 0x00002214 instance void modreq(System.Runtime.CompilerServices.IsExternalInit) set_Radius(float64 value)
+  property 4 0x0000 instance float64 Area()
+  property 5 0x0000 instance float64 Radius()
+typedef 9 0x00100109 Sample.Point extends [mscorlib]System.ValueType
+  field 10 0x0006 int32 X
+  field 11 0x0006 int32 Y
+  method 22 0x1886 0x0000 0x0000221d instance void .ctor(int32 x, int32 y)
+typedef 10 0x00000101 Sample.Access extends [mscorlib]System.Enum
+  field 12 0x0606 uint8 value__
+  field 13 0x8056 valuetype Sample.Access None
+  field 14 0x8056 valuetype Sample.Access Read
+  field 15 0x8056 valuetype Sample.Access Write
+  field 16 0x8056 valuetype Sample.Access ReadWrite
+typedef 11 0x00000101 Sample.Color extends [mscorlib]System.Enum
+  field 17 0x0606 int64 value__
+  field 18 0x8056 valuetype Sample.Color Red
+  field 19 0x8056 valuetype Sample.Color Green
+  field 20 0x8056 valuetype Sample.Color Blue
+typedef 12 0x00000101 Sample.Transform extends [mscorlib]System.MulticastDelegate
+  method 23 0x1886 0x0003 0x00000000 instance void .ctor(object object, native int method)
+  method 24 0x01c6 0x0003 0x00000000 instance int32 Invoke(int32 value)
+  method 25 0x01c6 0x0003 0x00000000 instance class [mscorlib]System.IAsyncResult BeginInvoke(int32 value, class [mscorlib]System.AsyncCallback callback, object object)
+  method 26 0x01c6 0x0003 0x00000000 instance int32 EndInvoke(class [mscorlib]System.IAsyncResult result)
+typedef 13 0x00100111 Sample.Union extends [mscorlib]System.ValueType
+  field 21 0x0006 int64 Whole
+  field 22 0x0006 int32 Low
+  field 23 0x0006 int32 High
+typedef 14 0x00100109 Sample.Buffer16 extends [mscorlib]System.ValueType
+  field 24 0x0006 valuetype Sample.Buffer16/<Data>e__FixedBuffer Data
+typedef 15 0x00100181 Sample.Native.Interop extends [mscorlib]System.Object
+  method 27 0x2096 0x0080 0x00000000 uint32 Ticks()
+    pinvoke 0x0100 kernel32.dll GetTickCount
+  method 28 0x2091 0x0080 0x00000000 int32 MessageBoxW(native int hwnd, string text, string caption, uint32 type)
+    pinvoke 0x0104 user32.dll MessageBoxW
+  method 29 0x0096 0x0000 0x0000222d int32* Offset(int32* p, int32 n)
+  method 30 0x0096 0x0000 0x00002235 void** Indirect(void** pp)
+  method 31 0x0096 0x0000 0x00002238 int32 Pinned(int32[] values)
+  method 32 0x0096 0x0000 0x00002260 int32 Stack()
+  method 33 0x0096 0x0000 0x00002278 int32 Call(method int32 *(int32) f, int32 x)
+  method 34 0x0096 0x0000 0x0000228e method unmanaged cdecl int32 *(int32) Native(method unmanaged stdcall void *(uint8*) f)
+  method 35 0x0091 0x0000 0x00002292 int32 Twice(int32 x)
+  method 36 0x0096 0x0000 0x00002297 int32 CallTwice()
+  method 37 0x0096 0x0000 0x000022a6 int32 Typed(int32 value)
+typedef 16 0x00100181 Sample.Native.Arrays extends [mscorlib]System.Object
+  field 25 0x0016 int32[,] Grid
+  field 26 0x0016 int32[][] Jagged
+  field 27 0x0016 string[,,] Cube
+  field 28 0x0031 uint8[] s_table
+  method 38 0x0096 0x0000 0x000022b5 int32 Corner(int32[,] grid)
+  method 39 0x0096 0x0000 0x000022c7 uint8 Lookup(int32 i)
+  method 40 0x1891 0x0000 0x000022d0 void .cctor()
+typedef 17 0x00100181 Sample.Native.Errors extends [mscorlib]System.Object
+  method 41 0x0096 0x0000 0x000022f8 string Guard(class [mscorlib]System.Func`1<int32> f)
+typedef 18 0x001000a1 Sample.Collections.IRegistry`2 extends -
+  generics TKey,TValue
+  method 42 0x0dc6 0x0000 0x00000000 instance !TValue get_Item(!TKey key)
+  property 6 0x0000 instance !TValue Item(!TKey)
+typedef 19 0x00100001 Sample.Collections.Registry`1 extends [mscorlib]System.Object
+  generics T
+  field 29 0x0021 class [mscorlib]System.Collections.Generic.Dictionary`2<string,!T> _items
+  field 30 0x0021 class [mscorlib]System.Collections.Generic.List`1<!T> _order
+  method 43 0x09e6 0x0000 0x00002388 instance !T get_Item(string key)
+  method 44 0x0086 0x0000 0x00002396 instance class [mscorlib]System.Collections.Generic.List`1<!T> Get()
+  method 45 0x0086 0x0000 0x0000239e instance void Add(string key, !T item)
+  method 46 0x0086 0x0000 0x000023b9 instance !!TOut Convert<TOut>(class [mscorlib]System.Func`2<!T,!!TOut> convert, int32 index)
+  method 47 0x0096 0x0000 0x000023cd class Sample.Collections.Registry`1<!T> Create()
+  method 48 0x0086 0x0000 0x000023d4 instance class [mscorlib]System.Collections.Generic.IEnumerable`1<string> Keys()
+  method 49 0x1886 0x0000 0x000023e4 instance void .ctor()
+  property 7 0x0000 instance !T Item(string)
+typedef 20 0x00100181 Sample.Collections.Algorithms extends [mscorlib]System.Object
+  method 50 0x0096 0x0000 0x00002402 !!T Max<T>(!!T a, !!T b)
+  method 51 0x0096 0x0000 0x00002418 int32 MaxOfInts()
+  method 52 0x0096 0x0000 0x0000242c int32 Sum<T>(!!T* values, int32 count)
+typedef 21 0x00100180 System.Runtime.CompilerServices.IsExternalInit extends [mscorlib]System.Object
+typedef 22 0x00000100 <PrivateImplementationDetails> extends [mscorlib]System.Object
+  field 31 0x0133 valuetype <PrivateImplementationDetails>/__StaticArrayInitTypeSize=16 5DFBABEEDF318BF33C0927C43D7630F51B82F351740301354FA3D7FC51F0132E
+typedef 23 0x0010010a Sample.Buffer16/<Data>e__FixedBuffer extends [mscorlib]System.ValueType
+  field 32 0x0006 uint8 FixedElementField
+typedef 24 0x00100002 Sample.Collections.Registry`1/Entry`1 extends [mscorlib]System.Object
+  generics T,TTag
+  field 33 0x0006 !T Value
+  field 34 0x0006 !TTag Tag
+  method 53 0x0086 0x0000 0x00002451 instance valuetype [mscorlib]System.Collections.Generic.KeyValuePair`2<!TTag,!T> Pair()
+  method 54 0x1886 0x0000 0x00002464 instance void .ctor()
+typedef 25 0x0010010a Sample.Collections.Registry`1/Cursor extends [mscorlib]System.ValueType
+  generics T
+  field 35 0x0006 int32 Position
+typedef 26 0x00100103 Sample.Collections.Registry`1/<Keys>d__8 extends [mscorlib]System.Object
+  generics T
+  field 36 0x0001 int32 <>1__state
+  field 37 0x0001 string <>2__current
+  field 38 0x0001 int32 <>l__initialThreadId
+  field 39 0x0006 class Sample.Collections.Registry`1<!T> <>4__this
+  field 40 0x0001 valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!T> <>7__wrap1
+  method 55 0x1886 0x0000 0x0000246c instance void .ctor(int32 <>1__state)
+  method 56 0x01e1 0x0000 0x00002488 instance void System.IDisposable.Dispose()
+  method 57 0x01e1 0x0000 0x000024d4 instance bool MoveNext()
+  method 58 0x0081 0x0000 0x00002584 instance void <>m__Finally1()
+  method 59 0x09e1 0x0000 0x0000259e instance string System.Collections.Generic.IEnumerator<System.String>.get_Current()
+  method 60 0x01e1 0x0000 0x000025a6 instance void System.Collections.IEnumerator.Reset()
+  method 61 0x09e1 0x0000 0x000025ad instance object System.Collections.IEnumerator.get_Current()
+  method 62 0x01e1 0x0000 0x000025b8 instance class [mscorlib]System.Collections.Generic.IEnumerator`1<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator()
+  method 63 0x01e1 0x0000 0x000025fb instance class [mscorlib]System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()
+  property 8 0x0000 instance string System.Collections.Generic.IEnumerator<System.String>.Current()
+  property 9 0x0000 instance object System.Collections.IEnumerator.Current()
+typedef 27 0x00000115 <PrivateImplementationDetails>/__StaticArrayInitTypeSize=16 extends [mscorlib]System.ValueType
+memberref 1 [mscorlib]System.Runtime.CompilerServices.CompilationRelaxationsAttribute :: instance void .ctor(int32)
+memberref 2 [mscorlib]System.Runtime.CompilerServices.RuntimeCompatibilityAttribute :: instance void .ctor()
+memberref 3 [mscorlib]System.Diagnostics.DebuggableAttribute :: instance void .ctor(valuetype [mscorlib]System.Diagnostics.DebuggableAttribute/DebuggingModes)
+memberref 4 [mscorlib]System.Security.Permissions.SecurityPermissionAttribute :: instance void .ctor(valuetype [mscorlib]System.Security.Permissions.SecurityAction)
+memberref 5 [mscorlib]System.Security.UnverifiableCodeAttribute :: instance void .ctor()
+memberref 6 [mscorlib]System.Runtime.CompilerServices.CompilerGeneratedAttribute :: instance void .ctor()
+memberref 7 [mscorlib]System.AttributeUsageAttribute :: instance void .ctor(valuetype [mscorlib]System.AttributeTargets)
+memberref 8 [mscorlib]System.Runtime.CompilerServices.IsReadOnlyAttribute :: instance void .ctor()
+memberref 9 [mscorlib]System.FlagsAttribute :: instance void .ctor()
+memberref 10 [mscorlib]System.Runtime.CompilerServices.FixedBufferAttribute :: instance void .ctor(class [mscorlib]System.Type, int32)
+memberref 11 [mscorlib]System.Runtime.CompilerServices.UnsafeValueTypeAttribute :: instance void .ctor()
+memberref 12 [mscorlib]System.Reflection.DefaultMemberAttribute :: instance void .ctor(string)
+memberref 13 [mscorlib]System.Runtime.CompilerServices.IteratorStateMachineAttribute :: instance void .ctor(class [mscorlib]System.Type)
+memberref 14 [mscorlib]System.IDisposable :: instance void Dispose()
+memberref 15 [mscorlib]System.Collections.IEnumerator :: instance bool MoveNext()
+memberref 16 class [mscorlib]System.Collections.Generic.IEnumerator`1<string> :: instance !0 get_Current()
+memberref 17 [mscorlib]System.Collections.IEnumerator :: instance void Reset()
+memberref 18 [mscorlib]System.Collections.IEnumerator :: instance object get_Current()
+memberref 19 class [mscorlib]System.Collections.Generic.IEnumerable`1<string> :: instance class [mscorlib]System.Collections.Generic.IEnumerator`1<!0> GetEnumerator()
+memberref 20 [mscorlib]System.Collections.IEnumerable :: instance class [mscorlib]System.Collections.IEnumerator GetEnumerator()
+memberref 21 [mscorlib]System.Diagnostics.DebuggerHiddenAttribute :: instance void .ctor()
+memberref 22 [mscorlib]System.Attribute :: instance void .ctor()
+memberref 23 [mscorlib]System.ArgIterator :: instance void .ctor(valuetype [mscorlib]System.RuntimeArgumentHandle)
+memberref 24 [mscorlib]System.ArgIterator :: instance typedref GetNextArg()
+memberref 25 Sample.Calculator::Sum :: vararg int32 Sum(int32, ..., int32, int32, int32)
+memberref 26 [mscorlib]System.Delegate :: class [mscorlib]System.Delegate Combine(class [mscorlib]System.Delegate, class [mscorlib]System.Delegate)
+memberref 27 [mscorlib]System.Threading.Interlocked :: !!0 CompareExchange``1(!!0&, !!0, !!0)
+memberref 28 [mscorlib]System.Delegate :: class [mscorlib]System.Delegate Remove(class [mscorlib]System.Delegate, class [mscorlib]System.Delegate)
+memberref 29 [mscorlib]System.Int32 :: instance string ToString()
+memberref 30 [mscorlib]System.String :: string Concat(string, string, string, string)
+memberref 31 [mscorlib]System.EventArgs :: class [mscorlib]System.EventArgs Empty
+memberref 32 [mscorlib]System.EventHandler :: instance void Invoke(object, class [mscorlib]System.EventArgs)
+memberref 33 [mscorlib]System.Object :: instance void .ctor()
+memberref 34 int32[,] :: instance int32 Get(int32, int32)
+memberref 35 [mscorlib]System.Array :: instance int32 GetLength(int32)
+memberref 36 int32[,] :: instance void .ctor(int32, int32)
+memberref 37 [mscorlib]System.Runtime.CompilerServices.RuntimeHelpers :: void InitializeArray(class [mscorlib]System.Array, valuetype [mscorlib]System.RuntimeFieldHandle)
+memberref 38 class [mscorlib]System.Func`1<int32> :: instance !0 Invoke()
+memberref 39 [mscorlib]System.Exception :: instance string get_Message()
+memberref 40 [mscorlib]System.String :: instance int32 get_Length()
+memberref 41 [mscorlib]System.String :: string Concat(string, string)
+memberref 42 [mscorlib]System.Console :: void WriteLine(string)
+memberref 43 class Sample.Collections.Registry`1<!0> :: class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0> _items
+memberref 44 class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0> :: instance !1 get_Item(!0)
+memberref 45 class Sample.Collections.Registry`1<!0> :: class [mscorlib]System.Collections.Generic.List`1<!0> _order
+memberref 46 class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0> :: instance void set_Item(!0, !1)
+memberref 47 class [mscorlib]System.Collections.Generic.List`1<!0> :: instance void Add(!0)
+memberref 48 class [mscorlib]System.Collections.Generic.List`1<!0> :: instance !0 get_Item(int32)
+memberref 49 class [mscorlib]System.Func`2<!0,!!0> :: instance !1 Invoke(!0)
+memberref 50 class Sample.Collections.Registry`1<!0> :: instance void .ctor()
+memberref 51 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: instance void .ctor(int32)
+memberref 52 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: class Sample.Collections.Registry`1<!0> <>4__this
+memberref 53 class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0> :: instance void .ctor()
+memberref 54 class [mscorlib]System.Collections.Generic.List`1<!0> :: instance void .ctor()
+memberref 55 class [mscorlib]System.IComparable`1<!!0> :: instance int32 CompareTo(!0)
+memberref 56 class Sample.Collections.Registry`1/Entry`1<!0,!1> :: !1 Tag
+memberref 57 class Sample.Collections.Registry`1/Entry`1<!0,!1> :: !0 Value
+memberref 58 valuetype [mscorlib]System.Collections.Generic.KeyValuePair`2<!1,!0> :: instance void .ctor(!0, !1)
+memberref 59 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: int32 <>1__state
+memberref 60 [mscorlib]System.Environment :: int32 get_CurrentManagedThreadId()
+memberref 61 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: int32 <>l__initialThreadId
+memberref 62 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: instance void <>m__Finally1()
+memberref 63 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!0> <>7__wrap1
+memberref 64 class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0> :: instance class [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection<!0,!1> get_Keys()
+memberref 65 class [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection<string,!0> :: instance valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<!0,!1> GetEnumerator()
+memberref 66 valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!0> :: instance !0 get_Current()
+memberref 67 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: string <>2__current
+memberref 68 valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!0> :: instance bool MoveNext()
+memberref 69 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: instance void System.IDisposable.Dispose()
+memberref 70 [mscorlib]System.NotSupportedException :: instance void .ctor()
+memberref 71 class Sample.Collections.Registry`1/<Keys>d__8<!0> :: instance class [mscorlib]System.Collections.Generic.IEnumerator`1<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator()
+typespec 1 class [mscorlib]System.IComparable`1<!0>
+typespec 2 class Sample.Collections.IRegistry`2<string,!0>
+typespec 3 class [mscorlib]System.Collections.Generic.IEnumerator`1<string>
+typespec 4 class [mscorlib]System.Collections.Generic.IEnumerable`1<string>
+typespec 5 class [mscorlib]System.IComparable`1<!!0>
+typespec 6 class [mscorlib]System.ValueType modreq([mscorlib]System.Runtime.InteropServices.UnmanagedType)
+typespec 7 int32[,]
+typespec 8 class [mscorlib]System.Func`1<int32>
+typespec 9 class Sample.Collections.Registry`1<!0>
+typespec 10 class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0>
+typespec 11 class [mscorlib]System.Collections.Generic.List`1<!0>
+typespec 12 class [mscorlib]System.Func`2<!0,!!0>
+typespec 13 class Sample.Collections.Registry`1/<Keys>d__8<!0>
+typespec 14 !!0
+typespec 15 class Sample.Collections.Registry`1/Entry`1<!0,!1>
+typespec 16 valuetype [mscorlib]System.Collections.Generic.KeyValuePair`2<!1,!0>
+typespec 17 valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!0>
+typespec 18 class [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection<string,!0>
+methodspec 1 [mscorlib]System.Threading.Interlocked::CompareExchange <class [mscorlib]System.EventHandler>
+methodspec 2 Sample.Collections.Algorithms::Max <int32>
+standalonesig 1 locals (valuetype [mscorlib]System.ArgIterator, int32, int32)
+standalonesig 2 locals (class [mscorlib]System.EventHandler, class [mscorlib]System.EventHandler, class [mscorlib]System.EventHandler)
+standalonesig 3 locals (int32)
+standalonesig 4 locals (int32*, int32[] pinned)
+standalonesig 5 locals (method int32 *(int32))
+standalonesig 6 method int32 *(int32)
+standalonesig 7 locals (int32, string, class [mscorlib]System.DivideByZeroException)
+standalonesig 8 locals (int32, int32)
+standalonesig 9 locals (bool, int32, class Sample.Collections.Registry`1<!0>, string)
+standalonesig 10 locals (class Sample.Collections.Registry`1/<Keys>d__8<!0>)
+constant 1 0x0d 0x04000002 6e861bf0f9210940
+constant 2 0x0e 0x04000003 630061006c006300
+constant 3 0x08 0x08000004 02000000
+constant 4 0x0d 0x04000009 182d4454fb210940
+constant 5 0x05 0x0400000d 00
+constant 6 0x05 0x0400000e 01
+constant 7 0x05 0x0400000f 02
+constant 8 0x05 0x04000010 03
+constant 9 0x0a 0x04000012 ffffffffffffffff
+constant 10 0x0a 0x04000013 0000000000000000
+constant 11 0x0a 0x04000014 0000000001000000
+us 0x000001 "zero"
+us 0x00000b "one"
+us 0x000013 "two"
+us 0x00001b "three"
+us 0x000027 "many"
+us 0x000031 "negative"
+us 0x000043 "shape at "
+us 0x000057 ","
+us 0x00005b "filtered: "
+us 0x000071 "invalid"
+us 0x000081 "done \u2713 \"quoted\"\ttabbed"

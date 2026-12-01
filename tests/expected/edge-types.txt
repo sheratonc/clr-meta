@@ -1,0 +1,20 @@
+private class <Module>
+    field    privatescope static int32[0...3,2...] Matrix
+    field    privatescope static int32 modopt([mscorlib]System.Runtime.CompilerServices.IsLong) Counter
+    method   0x00002050  public static void Global(int32[0...4] fixedSize, string[-1...1] centred)
+    method   0x00002054  public static vararg int32 Total(int32 first)
+    method   0x0000206c  public static int32 CallTotal()
+
+public sealed class Edge.Shapes : [mscorlib]System.Object
+    field    public static float64[,] Plane
+    field    public static valuetype [mscorlib]System.Environment/SpecialFolder Folder
+    field    public static class [.module helper.dll]Helper.Thing Remote
+    method   0x00002089  public static void Bounds(int32[0...3,0...3] grid, int32[1...] oneBased)
+    method   0x0000208b  public static int32 modopt([mscorlib]System.Runtime.CompilerServices.CallConvCdecl) Optional(int32 modopt([mscorlib]System.Runtime.CompilerServices.IsConst)* p)
+    method   0x0000208e  public static void Refs(typedref tr, method int32 *(int32, int32) fn, method instance explicit void *(object) callback)
+    method   0x00002090  public explicit void ExplicitThis(class Edge.Shapes self)
+    method   0x00002094  public static void Pinned()
+    method   0x000020a4  public static int32 Protected(int32 x)
+    method   0x000020dc  public specialname rtspecialname void .ctor()
+
+2 types, 10 methods, 5 fields

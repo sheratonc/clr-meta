@@ -1,0 +1,10 @@
+.method public static int32 CallTotal()
+  // <Module>::CallTotal, token 0x06000003, RVA 0x0000206c
+  // MethodDef row 3: name #Strings[0x117], signature #Blob[0x3a] = 00 00 08, params from Param row 4
+  // fat header (12 bytes), flags 0x013, 17 bytes of IL
+  .maxstack 4
+  IL_0000:  ldc.i4.1
+  IL_0001:  ldc.i4.2
+  IL_0002:  ldc.i8       3
+  IL_000b:  call         vararg int32 <Module>::Total(int32, ..., int32, int64)
+  IL_0010:  ret

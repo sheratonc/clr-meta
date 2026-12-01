@@ -1,0 +1,51 @@
+cor20 2.5 flags 0x00000001 entry 0x00000000
+metadata v4.0.30319
+rows 00 Module 1
+rows 01 TypeRef 10
+rows 02 TypeDef 2
+rows 04 Field 5
+rows 06 MethodDef 10
+rows 08 Param 11
+rows 0a MemberRef 3
+rows 11 StandAloneSig 3
+rows 1a ModuleRef 1
+rows 20 Assembly 1
+rows 23 AssemblyRef 1
+module edge.dll
+assembly edge 0.3.0.0 neutral flags 0x00000000 hash 0x00000000 key -
+assemblyref 1 mscorlib 4.0.0.0 neutral flags 0x00000000 key b77a5c561934e089
+moduleref 1 helper.dll
+typeref 1 [mscorlib]System.Runtime.CompilerServices.IsLong
+typeref 2 [mscorlib]System.ArgIterator
+typeref 3 [mscorlib]System.RuntimeArgumentHandle
+typeref 4 [mscorlib]System.Object
+typeref 5 [mscorlib]System.Environment
+typeref 6 [mscorlib]System.Environment/SpecialFolder
+typeref 7 [.module helper.dll]Helper.Thing
+typeref 8 [mscorlib]System.Runtime.CompilerServices.CallConvCdecl
+typeref 9 [mscorlib]System.Runtime.CompilerServices.IsConst
+typeref 10 [mscorlib]System.DivideByZeroException
+typedef 1 0x00000000 <Module> extends -
+  field 1 0x0010 int32[0...3,2...] Matrix
+  field 2 0x0010 int32 modopt([mscorlib]System.Runtime.CompilerServices.IsLong) Counter
+  method 1 0x0016 0x0000 0x00002050 void Global(int32[0...4] fixedSize, string[-1...1] centred)
+  method 2 0x0016 0x0000 0x00002054 vararg int32 Total(int32 first)
+  method 3 0x0016 0x0000 0x0000206c int32 CallTotal()
+typedef 2 0x00100101 Edge.Shapes extends [mscorlib]System.Object
+  field 3 0x0016 float64[,] Plane
+  field 4 0x0016 valuetype [mscorlib]System.Environment/SpecialFolder Folder
+  field 5 0x0016 class [.module helper.dll]Helper.Thing Remote
+  method 4 0x0016 0x0000 0x00002089 void Bounds(int32[0...3,0...3] grid, int32[1...] oneBased)
+  method 5 0x0016 0x0000 0x0000208b int32 modopt([mscorlib]System.Runtime.CompilerServices.CallConvCdecl) Optional(int32 modopt([mscorlib]System.Runtime.CompilerServices.IsConst)* p)
+  method 6 0x0016 0x0000 0x0000208e void Refs(typedref tr, method int32 *(int32, int32) fn, method instance explicit void *(object) callback)
+  method 7 0x0006 0x0000 0x00002090 instance explicit void ExplicitThis(class Edge.Shapes self)
+  method 8 0x0016 0x0000 0x00002094 void Pinned()
+  method 9 0x0016 0x0000 0x000020a4 int32 Protected(int32 x)
+  method 10 0x1806 0x0000 0x000020dc instance void .ctor()
+memberref 1 [mscorlib]System.ArgIterator :: instance void .ctor(valuetype [mscorlib]System.RuntimeArgumentHandle)
+memberref 2 [mscorlib]System.Object :: instance void .ctor()
+memberref 3 <Module>::Total :: vararg int32 Total(int32, ..., int32, int64)
+standalonesig 1 locals (valuetype [mscorlib]System.ArgIterator)
+standalonesig 2 locals (int32& pinned, string pinned, object)
+standalonesig 3 locals (int32)
+us 0x000001 " "

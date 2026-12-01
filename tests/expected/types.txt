@@ -1,0 +1,166 @@
+private sealed class Microsoft.CodeAnalysis.EmbeddedAttribute : [mscorlib]System.Attribute
+    method   0x00002050  public specialname rtspecialname void .ctor()
+
+private sealed class System.Runtime.CompilerServices.IsUnmanagedAttribute : [mscorlib]System.Attribute
+    method   0x00002058  public specialname rtspecialname void .ctor()
+
+private sealed class System.Runtime.CompilerServices.RefSafetyRulesAttribute : [mscorlib]System.Attribute
+    field    public initonly int32 Version
+    method   0x00002060  public specialname rtspecialname void .ctor(int32)
+
+public abstract sealed class Sample.Calculator : [mscorlib]System.Object
+    field    public static literal float64 Pi = 3.14159
+    field    public static literal string Name = "calc"
+    field    private static int32 s_calls
+    field    public static int32 modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile) Pending
+    method   0x0000206f  public static int32 Add(int32 a, int32 b)
+    method   0x00002080  public static int64 Scale(int64 value, int32 factor)
+    method   0x00002086  public static specialname int32& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) get_Calls()
+    method   0x00002090  public static vararg int32 Sum(int32 count)
+    method   0x000020c5  public static int32 SumOfThree()
+    method   0x000020d0  public static string Classify(int32 n)
+    property int32& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) Calls { get }
+
+public interface Sample.IShape
+    method   -           public abstract virtual newslot specialname float64 get_Area()
+    method   -           public abstract virtual newslot string Describe(valuetype Sample.Point& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) origin)
+    property float64 Area { get }
+
+public abstract class Sample.Shape : [mscorlib]System.Object, Sample.IShape
+    field    private class [mscorlib]System.EventHandler Changed
+    method   0x0000211c  public specialname void add_Changed(class [mscorlib]System.EventHandler value)
+    method   0x00002154  public specialname void remove_Changed(class [mscorlib]System.EventHandler value)
+    method   -           public abstract virtual newslot specialname float64 get_Area()
+    method   0x0000218c  public virtual newslot string Describe(valuetype Sample.Point& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) origin)
+    method   0x000021c4  family void OnChanged()
+    method   0x000021dc  family specialname rtspecialname void .ctor()
+    property float64 Area { get }
+    event    [mscorlib]System.EventHandler Changed { add remove }
+
+public sealed class Sample.Circle : Sample.Shape
+    field    private initonly float64 _radius
+    field    private initonly float64 <Radius>k__BackingField
+    field    private static literal float64 Pi = 3.141592653589793
+    method   0x000021e4  public specialname rtspecialname void .ctor(float64 radius)
+    method   0x000021f3  public virtual specialname float64 get_Area()
+    method   0x0000220c  public specialname float64 get_Radius()
+    method   0x00002214  public specialname void modreq(System.Runtime.CompilerServices.IsExternalInit) set_Radius(float64 value)
+    property float64 Area { get }
+    property float64 Radius { get set }
+
+public struct Sample.Point
+    field    public int32 X
+    field    public int32 Y
+    method   0x0000221d  public specialname rtspecialname void .ctor(int32 x, int32 y)
+
+public enum Sample.Access : uint8
+    field    public specialname rtspecialname uint8 value__
+    field    public static literal valuetype Sample.Access None = 0
+    field    public static literal valuetype Sample.Access Read = 1
+    field    public static literal valuetype Sample.Access Write = 2
+    field    public static literal valuetype Sample.Access ReadWrite = 3
+
+public enum Sample.Color : int64
+    field    public specialname rtspecialname int64 value__
+    field    public static literal valuetype Sample.Color Red = -1
+    field    public static literal valuetype Sample.Color Green = 0
+    field    public static literal valuetype Sample.Color Blue = 4294967296
+
+public delegate Sample.Transform
+    method   -           public specialname rtspecialname void .ctor(object object, native int method) runtime
+    method   -           public virtual newslot int32 Invoke(int32 value) runtime
+    method   -           public virtual newslot class [mscorlib]System.IAsyncResult BeginInvoke(int32 value, class [mscorlib]System.AsyncCallback callback, object object) runtime
+    method   -           public virtual newslot int32 EndInvoke(class [mscorlib]System.IAsyncResult result) runtime
+
+public explicit struct Sample.Union
+    field    public int64 Whole
+    field    public int32 Low
+    field    public int32 High
+
+public struct Sample.Buffer16
+    field    public valuetype Sample.Buffer16/<Data>e__FixedBuffer Data
+
+public abstract sealed class Sample.Native.Interop : [mscorlib]System.Object
+    method   -           public static pinvokeimpl(kernel32.dll!GetTickCount) uint32 Ticks() preservesig
+    method   -           private static pinvokeimpl(user32.dll!MessageBoxW) int32 MessageBoxW(native int hwnd, string text, string caption, uint32 type) preservesig
+    method   0x0000222d  public static int32* Offset(int32* p, int32 n)
+    method   0x00002235  public static void** Indirect(void** pp)
+    method   0x00002238  public static int32 Pinned(int32[] values)
+    method   0x00002260  public static int32 Stack()
+    method   0x00002278  public static int32 Call(method int32 *(int32) f, int32 x)
+    method   0x0000228e  public static method unmanaged cdecl int32 *(int32) Native(method unmanaged stdcall void *(uint8*) f)
+    method   0x00002292  private static int32 Twice(int32 x)
+    method   0x00002297  public static int32 CallTwice()
+    method   0x000022a6  public static int32 Typed(int32 value)
+
+public abstract sealed class Sample.Native.Arrays : [mscorlib]System.Object
+    field    public static int32[,] Grid
+    field    public static int32[][] Jagged
+    field    public static string[,,] Cube
+    field    private static initonly uint8[] s_table
+    method   0x000022b5  public static int32 Corner(int32[,] grid)
+    method   0x000022c7  public static uint8 Lookup(int32 i)
+    method   0x000022d0  private static specialname rtspecialname void .cctor()
+
+public abstract sealed class Sample.Native.Errors : [mscorlib]System.Object
+    method   0x000022f8  public static string Guard(class [mscorlib]System.Func`1<int32> f)
+
+public interface Sample.Collections.IRegistry`2<TKey,TValue>
+    method   -           public abstract virtual newslot specialname !TValue get_Item(!TKey key)
+    property !TValue Item(!TKey) { get }
+
+public class Sample.Collections.Registry`1<T> : [mscorlib]System.Object, Sample.Collections.IRegistry`2<string,!T>
+    field    private initonly class [mscorlib]System.Collections.Generic.Dictionary`2<string,!T> _items
+    field    private initonly class [mscorlib]System.Collections.Generic.List`1<!T> _order
+    method   0x00002388  public virtual final newslot specialname !T get_Item(string key)
+    method   0x00002396  public class [mscorlib]System.Collections.Generic.List`1<!T> Get()
+    method   0x0000239e  public void Add(string key, !T item)
+    method   0x000023b9  public !!TOut Convert<TOut>(class [mscorlib]System.Func`2<!T,!!TOut> convert, int32 index)
+    method   0x000023cd  public static class Sample.Collections.Registry`1<!T> Create()
+    method   0x000023d4  public class [mscorlib]System.Collections.Generic.IEnumerable`1<string> Keys()
+    method   0x000023e4  public specialname rtspecialname void .ctor()
+    property !T Item(string) { get }
+
+public abstract sealed class Sample.Collections.Algorithms : [mscorlib]System.Object
+    method   0x00002402  public static !!T Max<T>(!!T a, !!T b)
+    method   0x00002418  public static int32 MaxOfInts()
+    method   0x0000242c  public static int32 Sum<T>(!!T* values, int32 count)
+
+private abstract sealed class System.Runtime.CompilerServices.IsExternalInit : [mscorlib]System.Object
+
+private sealed class <PrivateImplementationDetails> : [mscorlib]System.Object
+    field    assembly static initonly valuetype <PrivateImplementationDetails>/__StaticArrayInitTypeSize=16 5DFBABEEDF318BF33C0927C43D7630F51B82F351740301354FA3D7FC51F0132E
+
+nested public struct Sample.Buffer16/<Data>e__FixedBuffer
+    field    public uint8 FixedElementField
+
+nested public class Sample.Collections.Registry`1/Entry`1<T,TTag> : [mscorlib]System.Object
+    field    public !T Value
+    field    public !TTag Tag
+    method   0x00002451  public valuetype [mscorlib]System.Collections.Generic.KeyValuePair`2<!TTag,!T> Pair()
+    method   0x00002464  public specialname rtspecialname void .ctor()
+
+nested public struct Sample.Collections.Registry`1/Cursor<T>
+    field    public int32 Position
+
+nested private sealed class Sample.Collections.Registry`1/<Keys>d__8<T> : [mscorlib]System.Object, [mscorlib]System.Collections.Generic.IEnumerable`1<string>, [mscorlib]System.Collections.IEnumerable, [mscorlib]System.Collections.Generic.IEnumerator`1<string>, [mscorlib]System.IDisposable, [mscorlib]System.Collections.IEnumerator
+    field    private int32 <>1__state
+    field    private string <>2__current
+    field    private int32 <>l__initialThreadId
+    field    public class Sample.Collections.Registry`1<!T> <>4__this
+    field    private valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!T> <>7__wrap1
+    method   0x0000246c  public specialname rtspecialname void .ctor(int32 <>1__state)
+    method   0x00002488  private virtual final newslot void System.IDisposable.Dispose()
+    method   0x000024d4  private virtual final newslot bool MoveNext()
+    method   0x00002584  private void <>m__Finally1()
+    method   0x0000259e  private virtual final newslot specialname string System.Collections.Generic.IEnumerator<System.String>.get_Current()
+    method   0x000025a6  private virtual final newslot void System.Collections.IEnumerator.Reset()
+    method   0x000025ad  private virtual final newslot specialname object System.Collections.IEnumerator.get_Current()
+    method   0x000025b8  private virtual final newslot class [mscorlib]System.Collections.Generic.IEnumerator`1<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator()
+    method   0x000025fb  private virtual final newslot class [mscorlib]System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()
+    property string System.Collections.Generic.IEnumerator<System.String>.Current { get }
+    property object System.Collections.IEnumerator.Current { get }
+
+nested assembly explicit struct <PrivateImplementationDetails>/__StaticArrayInitTypeSize=16
+
+26 types, 63 methods, 40 fields

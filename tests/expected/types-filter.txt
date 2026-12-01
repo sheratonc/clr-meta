@@ -1,0 +1,49 @@
+public interface Sample.Collections.IRegistry`2<TKey,TValue>
+    method   -           public abstract virtual newslot specialname !TValue get_Item(!TKey key)
+    property !TValue Item(!TKey) { get }
+
+public class Sample.Collections.Registry`1<T> : [mscorlib]System.Object, Sample.Collections.IRegistry`2<string,!T>
+    field    private initonly class [mscorlib]System.Collections.Generic.Dictionary`2<string,!T> _items
+    field    private initonly class [mscorlib]System.Collections.Generic.List`1<!T> _order
+    method   0x00002388  public virtual final newslot specialname !T get_Item(string key)
+    method   0x00002396  public class [mscorlib]System.Collections.Generic.List`1<!T> Get()
+    method   0x0000239e  public void Add(string key, !T item)
+    method   0x000023b9  public !!TOut Convert<TOut>(class [mscorlib]System.Func`2<!T,!!TOut> convert, int32 index)
+    method   0x000023cd  public static class Sample.Collections.Registry`1<!T> Create()
+    method   0x000023d4  public class [mscorlib]System.Collections.Generic.IEnumerable`1<string> Keys()
+    method   0x000023e4  public specialname rtspecialname void .ctor()
+    property !T Item(string) { get }
+
+public abstract sealed class Sample.Collections.Algorithms : [mscorlib]System.Object
+    method   0x00002402  public static !!T Max<T>(!!T a, !!T b)
+    method   0x00002418  public static int32 MaxOfInts()
+    method   0x0000242c  public static int32 Sum<T>(!!T* values, int32 count)
+
+nested public class Sample.Collections.Registry`1/Entry`1<T,TTag> : [mscorlib]System.Object
+    field    public !T Value
+    field    public !TTag Tag
+    method   0x00002451  public valuetype [mscorlib]System.Collections.Generic.KeyValuePair`2<!TTag,!T> Pair()
+    method   0x00002464  public specialname rtspecialname void .ctor()
+
+nested public struct Sample.Collections.Registry`1/Cursor<T>
+    field    public int32 Position
+
+nested private sealed class Sample.Collections.Registry`1/<Keys>d__8<T> : [mscorlib]System.Object, [mscorlib]System.Collections.Generic.IEnumerable`1<string>, [mscorlib]System.Collections.IEnumerable, [mscorlib]System.Collections.Generic.IEnumerator`1<string>, [mscorlib]System.IDisposable, [mscorlib]System.Collections.IEnumerator
+    field    private int32 <>1__state
+    field    private string <>2__current
+    field    private int32 <>l__initialThreadId
+    field    public class Sample.Collections.Registry`1<!T> <>4__this
+    field    private valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!T> <>7__wrap1
+    method   0x0000246c  public specialname rtspecialname void .ctor(int32 <>1__state)
+    method   0x00002488  private virtual final newslot void System.IDisposable.Dispose()
+    method   0x000024d4  private virtual final newslot bool MoveNext()
+    method   0x00002584  private void <>m__Finally1()
+    method   0x0000259e  private virtual final newslot specialname string System.Collections.Generic.IEnumerator<System.String>.get_Current()
+    method   0x000025a6  private virtual final newslot void System.Collections.IEnumerator.Reset()
+    method   0x000025ad  private virtual final newslot specialname object System.Collections.IEnumerator.get_Current()
+    method   0x000025b8  private virtual final newslot class [mscorlib]System.Collections.Generic.IEnumerator`1<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator()
+    method   0x000025fb  private virtual final newslot class [mscorlib]System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator()
+    property string System.Collections.Generic.IEnumerator<System.String>.Current { get }
+    property object System.Collections.IEnumerator.Current { get }
+
+6 types, 22 methods, 10 fields

@@ -1,0 +1,16 @@
+[package]
+name = "clr-meta"
+version = "0.1.0"
+edition = "2024"
+description = "Read .NET assembly metadata (ECMA-335) straight from the bytes: types, signatures, references, user strings and IL, with no .NET runtime."
+license = "MIT"
+repository = "https://github.com/sheratonc/clr-meta"
+readme = "README.md"
+keywords = ["dotnet", "ecma-335", "metadata", "reverse-engineering", "pe"]
+categories = ["command-line-utilities", "development-tools::debugging"]
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1

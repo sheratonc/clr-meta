@@ -1,0 +1,4 @@
+/target
+/ci/checker/bin
+/ci/checker/obj
+/ci/out

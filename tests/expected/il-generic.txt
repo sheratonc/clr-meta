@@ -1,0 +1,13 @@
+.method public static int32 MaxOfInts()
+  // Sample.Collections.Algorithms::MaxOfInts, token 0x06000033, RVA 0x00002418
+  // MethodDef row 51: name #Strings[0x91d], signature #Blob[0x1b7] = 00 00 08, params from Param row 47
+  // tiny header (1 byte), 16 bytes of IL
+  .maxstack 8
+  IL_0000:  ldc.i4.3
+  IL_0001:  ldc.i4.4
+  IL_0002:  call         !!0 Sample.Collections.Algorithms::Max<int32>(!!0, !!0)
+  IL_0007:  ldc.i4.1
+  IL_0008:  ldc.i4.2
+  IL_0009:  call         !!0 Sample.Collections.Algorithms::Max<int32>(!!0, !!0)
+  IL_000e:  add
+  IL_000f:  ret

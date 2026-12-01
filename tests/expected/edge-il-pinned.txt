@@ -1,0 +1,9 @@
+.method public static void Pinned()
+  // Edge.Shapes::Pinned, token 0x06000008, RVA 0x00002094
+  // MethodDef row 8: name #Strings[0x17b], signature #Blob[0x80] = 00 00 01, params from Param row 11
+  // fat header (12 bytes), flags 0x013, 3 bytes of IL
+  .maxstack 1
+  .locals init (int32& pinned V_0, string pinned V_1, object V_2)  // 0x11000002
+  IL_0000:  ldnull
+  IL_0001:  stloc.2
+  IL_0002:  ret

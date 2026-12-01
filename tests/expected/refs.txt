@@ -1,0 +1,133 @@
+Assembly references (1)
+  mscorlib 4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+
+Module references (2)
+  kernel32.dll (1 P/Invoke import)
+  user32.dll (1 P/Invoke import)
+
+Member references (71), grouped by where they point
+  [mscorlib] (54 references)
+    System.Runtime.CompilerServices.CompilationRelaxationsAttribute
+      method instance void .ctor(int32)
+    System.Runtime.CompilerServices.RuntimeCompatibilityAttribute
+      method instance void .ctor()
+    System.Diagnostics.DebuggableAttribute
+      method instance void .ctor(valuetype [mscorlib]System.Diagnostics.DebuggableAttribute/DebuggingModes)
+    System.Security.Permissions.SecurityPermissionAttribute
+      method instance void .ctor(valuetype [mscorlib]System.Security.Permissions.SecurityAction)
+    System.Security.UnverifiableCodeAttribute
+      method instance void .ctor()
+    System.Runtime.CompilerServices.CompilerGeneratedAttribute
+      method instance void .ctor()
+    System.AttributeUsageAttribute
+      method instance void .ctor(valuetype [mscorlib]System.AttributeTargets)
+    System.Runtime.CompilerServices.IsReadOnlyAttribute
+      method instance void .ctor()
+    System.FlagsAttribute
+      method instance void .ctor()
+    System.Runtime.CompilerServices.FixedBufferAttribute
+      method instance void .ctor(class [mscorlib]System.Type, int32)
+    System.Runtime.CompilerServices.UnsafeValueTypeAttribute
+      method instance void .ctor()
+    System.Reflection.DefaultMemberAttribute
+      method instance void .ctor(string)
+    System.Runtime.CompilerServices.IteratorStateMachineAttribute
+      method instance void .ctor(class [mscorlib]System.Type)
+    System.IDisposable
+      method instance void Dispose()
+    System.Collections.IEnumerator
+      method instance bool MoveNext()
+      method instance void Reset()
+      method instance object get_Current()
+    class [mscorlib]System.Collections.Generic.IEnumerator`1<string>
+      method instance !0 get_Current()
+    class [mscorlib]System.Collections.Generic.IEnumerable`1<string>
+      method instance class [mscorlib]System.Collections.Generic.IEnumerator`1<!0> GetEnumerator()
+    System.Collections.IEnumerable
+      method instance class [mscorlib]System.Collections.IEnumerator GetEnumerator()
+    System.Diagnostics.DebuggerHiddenAttribute
+      method instance void .ctor()
+    System.Attribute
+      method instance void .ctor()
+    System.ArgIterator
+      method instance void .ctor(valuetype [mscorlib]System.RuntimeArgumentHandle)
+      method instance typedref GetNextArg()
+    System.Delegate
+      method class [mscorlib]System.Delegate Combine(class [mscorlib]System.Delegate, class [mscorlib]System.Delegate)
+      method class [mscorlib]System.Delegate Remove(class [mscorlib]System.Delegate, class [mscorlib]System.Delegate)
+    System.Threading.Interlocked
+      method !!0 CompareExchange``1(!!0&, !!0, !!0)
+    System.Int32
+      method instance string ToString()
+    System.String
+      method string Concat(string, string, string, string)
+      method instance int32 get_Length()
+      method string Concat(string, string)
+    System.EventArgs
+      field  class [mscorlib]System.EventArgs Empty
+    System.EventHandler
+      method instance void Invoke(object, class [mscorlib]System.EventArgs)
+    System.Object
+      method instance void .ctor()
+    System.Array
+      method instance int32 GetLength(int32)
+    System.Runtime.CompilerServices.RuntimeHelpers
+      method void InitializeArray(class [mscorlib]System.Array, valuetype [mscorlib]System.RuntimeFieldHandle)
+    class [mscorlib]System.Func`1<int32>
+      method instance !0 Invoke()
+    System.Exception
+      method instance string get_Message()
+    System.Console
+      method void WriteLine(string)
+    class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0>
+      method instance !1 get_Item(!0)
+      method instance void set_Item(!0, !1)
+      method instance void .ctor()
+      method instance class [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection<!0,!1> get_Keys()
+    class [mscorlib]System.Collections.Generic.List`1<!0>
+      method instance void Add(!0)
+      method instance !0 get_Item(int32)
+      method instance void .ctor()
+    class [mscorlib]System.Func`2<!0,!!0>
+      method instance !1 Invoke(!0)
+    class [mscorlib]System.IComparable`1<!!0>
+      method instance int32 CompareTo(!0)
+    valuetype [mscorlib]System.Collections.Generic.KeyValuePair`2<!1,!0>
+      method instance void .ctor(!0, !1)
+    System.Environment
+      method int32 get_CurrentManagedThreadId()
+    class [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection<string,!0>
+      method instance valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<!0,!1> GetEnumerator()
+    valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!0>
+      method instance !0 get_Current()
+      method instance bool MoveNext()
+    System.NotSupportedException
+      method instance void .ctor()
+  this module (15 references)
+    Sample.Calculator::Sum
+      method vararg int32 Sum(int32, ..., int32, int32, int32)
+    class Sample.Collections.Registry`1<!0>
+      field  class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0> _items
+      field  class [mscorlib]System.Collections.Generic.List`1<!0> _order
+      method instance void .ctor()
+    class Sample.Collections.Registry`1/<Keys>d__8<!0>
+      method instance void .ctor(int32)
+      field  class Sample.Collections.Registry`1<!0> <>4__this
+      field  int32 <>1__state
+      field  int32 <>l__initialThreadId
+      method instance void <>m__Finally1()
+      field  valuetype [mscorlib]System.Collections.Generic.Dictionary`2/KeyCollection/Enumerator<string,!0> <>7__wrap1
+      field  string <>2__current
+      method instance void System.IDisposable.Dispose()
+      method instance class [mscorlib]System.Collections.Generic.IEnumerator`1<string> System.Collections.Generic.IEnumerable<System.String>.GetEnumerator()
+    class Sample.Collections.Registry`1/Entry`1<!0,!1>
+      field  !1 Tag
+      field  !0 Value
+  other (2 references)
+    int32[,]
+      method instance int32 Get(int32, int32)
+      method instance void .ctor(int32, int32)
+
+Generic method instantiations (2)
+  [mscorlib]System.Threading.Interlocked::CompareExchange<class [mscorlib]System.EventHandler>
+  Sample.Collections.Algorithms::Max<int32>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="903" height="542" viewBox="0 0 902.6 542.0" role="img" aria-label="Terminal demo: file identifies a .NET assembly; clr-meta lists a generic type's methods with decoded signatures and disassembles a method's IL">
+  <style>
+    text { font-family: ui-monospace, 'JetBrains Mono', 'Cascadia Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13.2px; }
+    .l { opacity: 0; animation: show 0.01s steps(1, end) forwards; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes hide { to { opacity: 0; } }
+    .cursor { animation: blink 1.06s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes type0 { to { transform: translateX(119.2px); } }
+    .ty0 { animation: type0 0.45s steps(15, end) 0.60s both; }
+    .cu0 { animation: hide 0.01s steps(1, end) 1.05s forwards; }
+    @keyframes type2 { to { transform: translateX(413.4px); } }
+    .ty2 { animation: type2 1.56s steps(52, end) 2.45s both; }
+    .cu2 { animation: hide 0.01s steps(1, end) 4.01s forwards; }
+    @keyframes type9 { to { transform: translateX(373.7px); } }
+    .ty9 { animation: type9 1.41s steps(47, end) 5.63s both; }
+    .cu9 { animation: hide 0.01s steps(1, end) 7.04s forwards; }
+    @media (prefers-reduced-motion: reduce) { .l { animation: none; opacity: 1; } .cover { display: none; } g[class^="ty"], .cursor { animation: none; } }
+  </style>
+  <rect x="0.75" y="0.75" width="901.1" height="540.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M0.75 36V12.75a12 12 0 0 1 12-12h877.1a12 12 0 0 1 12 12V36z" fill="#161b22"/>
+  <line x1="0.75" y1="36" x2="901.9" y2="36" stroke="#30363d"/>
+  <circle cx="20" cy="18.0" r="5.5" fill="#ff5f57"/><circle cx="38" cy="18.0" r="5.5" fill="#febc2e"/><circle cx="56" cy="18.0" r="5.5" fill="#28c840"/>
+  <text x="451.3" y="22.5" text-anchor="middle" fill="#8b949e" font-size="12">clr-meta: types, signatures and IL from a .NET assembly</text>
+  <g class="l" style="animation-delay: 0.60s"><text x="22" y="68.5" textLength="135.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">$ </tspan><tspan fill="#e6edf3" font-weight="700">file sample.dll</tspan></text><g class="ty0"><rect class="cover" x="37.9" y="54.0" width="864.7" height="19.5" fill="#0d1117"/><rect class="cu0 cover" x="37.9" y="57.0" width="8.0" height="14.5" fill="#e6edf3" opacity="0.85"/></g></g>
+  <text x="22" y="88.0" textLength="763.2" lengthAdjust="spacing" class="l" style="animation-delay: 1.50s" xml:space="preserve"><tspan fill="#e6edf3">sample.dll: PE32 executable for MS Windows 4.00 (DLL), Intel i386 Mono/.Net assembly, 3 sections</tspan></text>
+  <g class="l" style="animation-delay: 2.45s"><text x="22" y="107.5" textLength="429.3" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">$ </tspan><tspan fill="#e6edf3" font-weight="700">clr-meta -t Sample.Collections.Algorithms sample.dll</tspan></text><g class="ty2"><rect class="cover" x="37.9" y="93.0" width="864.7" height="19.5" fill="#0d1117"/><rect class="cu2 cover" x="37.9" y="96.0" width="8.0" height="14.5" fill="#e6edf3" opacity="0.85"/></g></g>
+  <text x="22" y="127.0" textLength="667.8" lengthAdjust="spacing" class="l" style="animation-delay: 4.46s" xml:space="preserve"><tspan fill="#6e7681">public abstract sealed class</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e6edf3" font-weight="700">Sample.Collections.Algorithms</tspan><tspan fill="#e6edf3"> : [mscorlib]System.Object</tspan></text>
+  <text x="22" y="146.5" textLength="500.9" lengthAdjust="spacing" class="l" style="animation-delay: 4.51s" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#6e7681">method  </tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#56d4dd">0x00002402</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">public static</tspan><tspan fill="#e6edf3"> !!T </tspan><tspan fill="#7ee787">Max</tspan><tspan fill="#e6edf3">&lt;T&gt;(!!T a, !!T b)</tspan></text>
+  <text x="22" y="166.0" textLength="445.2" lengthAdjust="spacing" class="l" style="animation-delay: 4.56s" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#6e7681">method  </tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#56d4dd">0x00002418</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">public static</tspan><tspan fill="#e6edf3"> int32 </tspan><tspan fill="#7ee787">MaxOfInts</tspan><tspan fill="#e6edf3">()</tspan></text>
+  <text x="22" y="185.5" textLength="612.1" lengthAdjust="spacing" class="l" style="animation-delay: 4.61s" xml:space="preserve"><tspan fill="#e6edf3">    </tspan><tspan fill="#6e7681">method  </tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#56d4dd">0x0000242c</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">public static</tspan><tspan fill="#e6edf3"> int32 </tspan><tspan fill="#7ee787">Sum</tspan><tspan fill="#e6edf3">&lt;T&gt;(!!T* values, int32 count)</tspan></text>
+  <text x="22" y="205.0" class="l" style="animation-delay: 4.66s" xml:space="preserve"></text>
+  <text x="22" y="224.5" textLength="214.7" lengthAdjust="spacing" class="l" style="animation-delay: 4.68s" xml:space="preserve"><tspan fill="#6e7681">1 type, 3 methods, 0 fields</tspan></text>
+  <g class="l" style="animation-delay: 5.63s"><text x="22" y="244.0" textLength="389.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#7ee787" font-weight="700">$ </tspan><tspan fill="#e6edf3" font-weight="700">clr-meta --il Sample.Calculator::Add sample.dll</tspan></text><g class="ty9"><rect class="cover" x="37.9" y="229.5" width="864.7" height="19.5" fill="#0d1117"/><rect class="cu9 cover" x="37.9" y="232.5" width="8.0" height="14.5" fill="#e6edf3" opacity="0.85"/></g></g>
+  <text x="22" y="263.5" textLength="389.6" lengthAdjust="spacing" class="l" style="animation-delay: 7.49s" xml:space="preserve"><tspan fill="#d2a8ff">.method</tspan><tspan fill="#e6edf3"> </tspan><tspan fill="#e3b341">public static</tspan><tspan fill="#e6edf3"> int32 Add(int32 a, int32 b)</tspan></text>
+  <text x="22" y="283.0" textLength="484.9" lengthAdjust="spacing" class="l" style="animation-delay: 7.54s" xml:space="preserve"><tspan fill="#6e7681">  // Sample.Calculator::Add, token 0x06000004, RVA 0x0000206f</tspan></text>
+  <text x="22" y="302.5" textLength="858.6" lengthAdjust="spacing" class="l" style="animation-delay: 7.59s" xml:space="preserve"><tspan fill="#6e7681">  // MethodDef row 4: name #Strings[0x1b5], signature #Blob[0x3dc] = 00 02 08 08 08, params from Param row 1</tspan></text>
+  <text x="22" y="322.0" textLength="325.9" lengthAdjust="spacing" class="l" style="animation-delay: 7.64s" xml:space="preserve"><tspan fill="#6e7681">  // tiny header (1 byte), 16 bytes of IL</tspan></text>
+  <text x="22" y="341.5" textLength="103.4" lengthAdjust="spacing" class="l" style="animation-delay: 7.69s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#d2a8ff">.maxstack</tspan><tspan fill="#e6edf3"> 8</tspan></text>
+  <text x="22" y="361.0" textLength="453.2" lengthAdjust="spacing" class="l" style="animation-delay: 7.74s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_0000:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">ldsfld      </tspan><tspan fill="#e6edf3"> int32 Sample.Calculator::s_calls</tspan></text>
+  <text x="22" y="380.5" textLength="190.8" lengthAdjust="spacing" class="l" style="animation-delay: 7.79s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_0005:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">ldc.i4.1    </tspan></text>
+  <text x="22" y="400.0" textLength="190.8" lengthAdjust="spacing" class="l" style="animation-delay: 7.84s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_0006:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">add         </tspan></text>
+  <text x="22" y="419.5" textLength="453.2" lengthAdjust="spacing" class="l" style="animation-delay: 7.89s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_0007:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">stsfld      </tspan><tspan fill="#e6edf3"> int32 Sample.Calculator::s_calls</tspan></text>
+  <text x="22" y="439.0" textLength="190.8" lengthAdjust="spacing" class="l" style="animation-delay: 7.94s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_000c:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">ldarg.0     </tspan></text>
+  <text x="22" y="458.5" textLength="190.8" lengthAdjust="spacing" class="l" style="animation-delay: 7.99s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_000d:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">ldarg.1     </tspan></text>
+  <text x="22" y="478.0" textLength="190.8" lengthAdjust="spacing" class="l" style="animation-delay: 8.04s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_000e:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">add         </tspan></text>
+  <text x="22" y="497.5" textLength="190.8" lengthAdjust="spacing" class="l" style="animation-delay: 8.09s" xml:space="preserve"><tspan fill="#e6edf3">  </tspan><tspan fill="#6e7681">IL_000f:</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#e3b341">ret         </tspan></text>
+  <g class="l" style="animation-delay: 8.14s"><text x="22" y="517.0"><tspan fill="#7ee787" font-weight="700">$</tspan></text><rect class="cursor" x="37.9" y="505.5" width="8.0" height="14.5" fill="#e6edf3" opacity="0.85"/></g>
+</svg>

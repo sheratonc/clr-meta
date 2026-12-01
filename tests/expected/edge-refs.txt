@@ -1,0 +1,15 @@
+Assembly references (1)
+  mscorlib 4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
+
+Module references (1)
+  helper.dll (0 P/Invoke imports)
+
+Member references (3), grouped by where they point
+  [mscorlib] (2 references)
+    System.ArgIterator
+      method instance void .ctor(valuetype [mscorlib]System.RuntimeArgumentHandle)
+    System.Object
+      method instance void .ctor()
+  this module (1 reference)
+    <Module>::Total
+      method vararg int32 Total(int32, ..., int32, int64)

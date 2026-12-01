@@ -1,0 +1,12 @@
+User strings (#US, 11 strings, 176 bytes)
+  0x70000001  "zero"
+  0x7000000b  "one"
+  0x70000013  "two"
+  0x7000001b  "three"
+  0x70000027  "many"
+  0x70000031  "negative"
+  0x70000043  "shape at "
+  0x70000057  ","
+  0x7000005b  "filtered: "
+  0x70000071  "invalid"
+  0x70000081  "done ✓ \"quoted\"\ttabbed"

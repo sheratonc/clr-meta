@@ -1,0 +1,568 @@
+body 1 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000016
+  0006 ret
+body 2 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000016
+  0006 ret
+body 3 tiny maxstack 8 size 14 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000016
+  0006 ldarg.0
+  0007 ldarg.1
+  0008 stfld 0x04000001
+  000d ret
+body 4 tiny maxstack 8 size 16 init 0 locals 0x00000000 clauses 0
+  0000 ldsfld 0x04000004
+  0005 ldc.i4.1
+  0006 add
+  0007 stsfld 0x04000004
+  000c ldarg.0
+  000d ldarg.1
+  000e add
+  000f ret
+body 5 tiny maxstack 8 size 5 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldarg.1
+  0002 conv.i8
+  0003 mul
+  0004 ret
+body 6 tiny maxstack 8 size 6 init 0 locals 0x00000000 clauses 0
+  0000 ldsflda 0x04000004
+  0005 ret
+body 7 fat maxstack 2 size 41 init 1 locals 0x11000001 clauses 0
+  0000 ldloca.s 0
+  0002 arglist
+  0004 call 0x0a000017
+  0009 ldc.i4.0
+  000a stloc.1
+  000b ldc.i4.0
+  000c stloc.2
+  000d br.s 0023
+  000f ldloc.1
+  0010 ldloca.s 0
+  0012 call 0x0a000018
+  0017 refanyval 0x01000030
+  001c ldind.i4
+  001d add
+  001e stloc.1
+  001f ldloc.2
+  0020 ldc.i4.1
+  0021 add
+  0022 stloc.2
+  0023 ldloc.2
+  0024 ldarg.0
+  0025 blt.s 000f
+  0027 ldloc.1
+  0028 ret
+body 8 tiny maxstack 8 size 10 init 0 locals 0x00000000 clauses 0
+  0000 ldc.i4.3
+  0001 ldc.i4.1
+  0002 ldc.i4.2
+  0003 ldc.i4.3
+  0004 call 0x0a000019
+  0009 ret
+body 9 fat maxstack 2 size 64 init 1 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 switch (0018,001e,0024,002a)
+  0016 br.s 0030
+  0018 ldstr 0x70000001
+  001d ret
+  001e ldstr 0x7000000b
+  0023 ret
+  0024 ldstr 0x70000013
+  0029 ret
+  002a ldstr 0x7000001b
+  002f ret
+  0030 ldarg.0
+  0031 ldc.i4.0
+  0032 blt.s 003a
+  0034 ldstr 0x70000027
+  0039 ret
+  003a ldstr 0x70000031
+  003f ret
+body 12 fat maxstack 3 size 41 init 1 locals 0x11000002 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x04000006
+  0006 stloc.0
+  0007 ldloc.0
+  0008 stloc.1
+  0009 ldloc.1
+  000a ldarg.1
+  000b call 0x0a00001a
+  0010 castclass 0x01000011
+  0015 stloc.2
+  0016 ldarg.0
+  0017 ldflda 0x04000006
+  001c ldloc.2
+  001d ldloc.1
+  001e call 0x2b000001
+  0023 stloc.0
+  0024 ldloc.0
+  0025 ldloc.1
+  0026 bne.un.s 0007
+  0028 ret
+body 13 fat maxstack 3 size 41 init 1 locals 0x11000002 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x04000006
+  0006 stloc.0
+  0007 ldloc.0
+  0008 stloc.1
+  0009 ldloc.1
+  000a ldarg.1
+  000b call 0x0a00001c
+  0010 castclass 0x01000011
+  0015 stloc.2
+  0016 ldarg.0
+  0017 ldflda 0x04000006
+  001c ldloc.2
+  001d ldloc.1
+  001e call 0x2b000001
+  0023 stloc.0
+  0024 ldloc.0
+  0025 ldloc.1
+  0026 bne.un.s 0007
+  0028 ret
+body 15 fat maxstack 4 size 44 init 1 locals 0x11000003 clauses 0
+  0000 ldstr 0x70000043
+  0005 ldarg.1
+  0006 ldfld 0x0400000a
+  000b stloc.0
+  000c ldloca.s 0
+  000e call 0x0a00001d
+  0013 ldstr 0x70000057
+  0018 ldarg.1
+  0019 ldfld 0x0400000b
+  001e stloc.0
+  001f ldloca.s 0
+  0021 call 0x0a00001d
+  0026 call 0x0a00001e
+  002b ret
+body 16 tiny maxstack 8 size 23 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x04000006
+  0006 dup
+  0007 brtrue.s 000b
+  0009 pop
+  000a ret
+  000b ldarg.0
+  000c ldsfld 0x0a00001f
+  0011 callvirt 0x0a000020
+  0016 ret
+body 17 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000021
+  0006 ret
+body 18 tiny maxstack 8 size 14 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x06000011
+  0006 ldarg.0
+  0007 ldarg.1
+  0008 stfld 0x04000007
+  000d ret
+body 19 tiny maxstack 8 size 24 init 0 locals 0x00000000 clauses 0
+  0000 ldc.r8 0x400921fb54442d18
+  0009 ldarg.0
+  000a ldfld 0x04000007
+  000f mul
+  0010 ldarg.0
+  0011 ldfld 0x04000007
+  0016 mul
+  0017 ret
+body 20 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x04000008
+  0006 ret
+body 21 tiny maxstack 8 size 8 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldarg.1
+  0002 stfld 0x04000008
+  0007 ret
+body 22 tiny maxstack 8 size 15 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldarg.1
+  0002 stfld 0x0400000a
+  0007 ldarg.0
+  0008 ldarg.2
+  0009 stfld 0x0400000b
+  000e ret
+body 29 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldarg.1
+  0002 conv.i
+  0003 ldc.i4.4
+  0004 mul
+  0005 add
+  0006 ret
+body 30 tiny maxstack 8 size 2 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ret
+body 31 fat maxstack 2 size 27 init 1 locals 0x11000004 clauses 0
+  0000 ldarg.0
+  0001 dup
+  0002 stloc.1
+  0003 brfalse.s 000a
+  0005 ldloc.1
+  0006 ldlen
+  0007 conv.i4
+  0008 brtrue.s 000f
+  000a ldc.i4.0
+  000b conv.u
+  000c stloc.0
+  000d br.s 0018
+  000f ldloc.1
+  0010 ldc.i4.0
+  0011 ldelema 0x01000030
+  0016 conv.u
+  0017 stloc.0
+  0018 ldloc.0
+  0019 ldind.i4
+  001a ret
+body 32 fat maxstack 3 size 10 init 1 locals 0x00000000 clauses 0
+  0000 ldc.i4.s 16
+  0002 conv.u
+  0003 localloc
+  0005 dup
+  0006 ldc.i4.7
+  0007 stind.i4
+  0008 ldind.i4
+  0009 ret
+body 33 fat maxstack 2 size 10 init 1 locals 0x11000005 clauses 0
+  0000 ldarg.0
+  0001 stloc.0
+  0002 ldarg.1
+  0003 ldloc.0
+  0004 calli 0x11000006
+  0009 ret
+body 34 tiny maxstack 8 size 3 init 0 locals 0x00000000 clauses 0
+  0000 ldc.i4.0
+  0001 conv.u
+  0002 ret
+body 35 tiny maxstack 8 size 4 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldc.i4.2
+  0002 mul
+  0003 ret
+body 36 tiny maxstack 8 size 14 init 0 locals 0x00000000 clauses 0
+  0000 ldftn 0x06000023
+  0006 ldc.i4.s 21
+  0008 call 0x06000021
+  000d ret
+body 37 tiny maxstack 8 size 14 init 0 locals 0x00000000 clauses 0
+  0000 ldarga.s 0
+  0002 mkrefany 0x01000030
+  0007 refanyval 0x01000030
+  000c ldind.i4
+  000d ret
+body 38 tiny maxstack 8 size 17 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldc.i4.0
+  0002 ldc.i4.0
+  0003 call 0x0a000022
+  0008 ldarg.0
+  0009 ldc.i4.1
+  000a callvirt 0x0a000023
+  000f add
+  0010 ret
+body 39 tiny maxstack 8 size 8 init 0 locals 0x00000000 clauses 0
+  0000 ldsfld 0x0400001c
+  0005 ldarg.0
+  0006 ldelem.u1
+  0007 ret
+body 40 tiny maxstack 8 size 36 init 0 locals 0x00000000 clauses 0
+  0000 ldc.i4.3
+  0001 ldc.i4.4
+  0002 newobj 0x0a000024
+  0007 stsfld 0x04000019
+  000c ldc.i4.s 16
+  000e newarr 0x01000036
+  0013 dup
+  0014 ldtoken 0x0400001f
+  0019 call 0x0a000025
+  001e stsfld 0x0400001c
+  0023 ret
+body 41 fat maxstack 2 size 91 init 1 locals 0x11000007 clauses 3
+  eh 1 0x0 0x11 0x31 0x14 0x11
+  eh 0 0x0 0x11 0x45 0x9 0x100001d
+  eh 2 0x0 0x4e 0x4e 0xb 0x0
+  0000 ldarg.0
+  0001 callvirt 0x0a000026
+  0006 stloc.0
+  0007 ldloca.s 0
+  0009 call 0x0a00001d
+  000e stloc.1
+  000f leave.s 0059
+  0011 isinst 0x0100001c
+  0016 dup
+  0017 brtrue.s 001d
+  0019 pop
+  001a ldc.i4.0
+  001b br.s 002f
+  001d stloc.2
+  001e ldloc.2
+  001f callvirt 0x0a000027
+  0024 callvirt 0x0a000028
+  0029 ldc.i4.0
+  002a cgt
+  002c ldc.i4.0
+  002d cgt.un
+  002f endfilter
+  0031 pop
+  0032 ldstr 0x7000005b
+  0037 ldloc.2
+  0038 callvirt 0x0a000027
+  003d call 0x0a000029
+  0042 stloc.1
+  0043 leave.s 0059
+  0045 pop
+  0046 ldstr 0x70000071
+  004b stloc.1
+  004c leave.s 0059
+  004e ldstr 0x70000081
+  0053 call 0x0a00002a
+  0058 endfinally
+  0059 ldloc.1
+  005a ret
+body 43 tiny maxstack 8 size 13 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a00002b
+  0006 ldarg.1
+  0007 callvirt 0x0a00002c
+  000c ret
+body 44 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a00002d
+  0006 ret
+body 45 tiny maxstack 8 size 26 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a00002b
+  0006 ldarg.1
+  0007 ldarg.2
+  0008 callvirt 0x0a00002e
+  000d ldarg.0
+  000e ldfld 0x0a00002d
+  0013 ldarg.2
+  0014 callvirt 0x0a00002f
+  0019 ret
+body 46 tiny maxstack 8 size 19 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.1
+  0001 ldarg.0
+  0002 ldfld 0x0a00002d
+  0007 ldarg.2
+  0008 callvirt 0x0a000030
+  000d callvirt 0x0a000031
+  0012 ret
+body 47 tiny maxstack 8 size 6 init 0 locals 0x00000000 clauses 0
+  0000 newobj 0x0a000032
+  0005 ret
+body 48 tiny maxstack 8 size 15 init 0 locals 0x00000000 clauses 0
+  0000 ldc.i4.s -2
+  0002 newobj 0x0a000033
+  0007 dup
+  0008 ldarg.0
+  0009 stfld 0x0a000034
+  000e ret
+body 49 tiny maxstack 8 size 29 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 newobj 0x0a000035
+  0006 stfld 0x0a00002b
+  000b ldarg.0
+  000c newobj 0x0a000036
+  0011 stfld 0x0a00002d
+  0016 ldarg.0
+  0017 call 0x0a000021
+  001c ret
+body 50 tiny maxstack 8 size 21 init 0 locals 0x00000000 clauses 0
+  0000 ldarga.s 0
+  0002 ldarg.1
+  0003 constrained. 0x1b00000e
+  0009 callvirt 0x0a000037
+  000e ldc.i4.0
+  000f bge.s 0013
+  0011 ldarg.1
+  0012 ret
+  0013 ldarg.0
+  0014 ret
+body 51 tiny maxstack 8 size 16 init 0 locals 0x00000000 clauses 0
+  0000 ldc.i4.3
+  0001 ldc.i4.4
+  0002 call 0x2b000002
+  0007 ldc.i4.1
+  0008 ldc.i4.2
+  0009 call 0x2b000002
+  000e add
+  000f ret
+body 52 fat maxstack 2 size 25 init 1 locals 0x11000008 clauses 0
+  0000 ldc.i4.0
+  0001 stloc.0
+  0002 ldc.i4.0
+  0003 stloc.1
+  0004 br.s 0013
+  0006 ldloc.0
+  0007 sizeof 0x1b00000e
+  000d add
+  000e stloc.0
+  000f ldloc.1
+  0010 ldc.i4.1
+  0011 add
+  0012 stloc.1
+  0013 ldloc.1
+  0014 ldarg.1
+  0015 blt.s 0006
+  0017 ldloc.0
+  0018 ret
+body 53 tiny maxstack 8 size 18 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a000038
+  0006 ldarg.0
+  0007 ldfld 0x0a000039
+  000c newobj 0x0a00003a
+  0011 ret
+body 54 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000021
+  0006 ret
+body 55 tiny maxstack 8 size 25 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000021
+  0006 ldarg.0
+  0007 ldarg.1
+  0008 stfld 0x0a00003b
+  000d ldarg.0
+  000e call 0x0a00003c
+  0013 stfld 0x0a00003d
+  0018 ret
+body 56 fat maxstack 2 size 47 init 1 locals 0x11000003 clauses 1
+  eh 2 0x11 0x2 0x13 0x7 0x0
+  0000 ldarg.0
+  0001 ldfld 0x0a00003b
+  0006 stloc.0
+  0007 ldloc.0
+  0008 ldc.i4.s -3
+  000a beq.s 0010
+  000c ldloc.0
+  000d ldc.i4.1
+  000e bne.un.s 001a
+  0010 nop
+  0011 leave.s 001a
+  0013 ldarg.0
+  0014 call 0x0a00003e
+  0019 endfinally
+  001a ldarg.0
+  001b ldflda 0x0a00003f
+  0020 initobj 0x1b000011
+  0026 ldarg.0
+  0027 ldc.i4.s -2
+  0029 stfld 0x0a00003b
+  002e ret
+body 57 fat maxstack 2 size 146 init 1 locals 0x11000009 clauses 1
+  eh 4 0x0 0x89 0x89 0x7 0x0
+  0000 ldarg.0
+  0001 ldfld 0x0a00003b
+  0006 stloc.1
+  0007 ldarg.0
+  0008 ldfld 0x0a000034
+  000d stloc.2
+  000e ldloc.1
+  000f brfalse.s 0019
+  0011 ldloc.1
+  0012 ldc.i4.1
+  0013 beq.s 005e
+  0015 ldc.i4.0
+  0016 stloc.0
+  0017 leave.s 0090
+  0019 ldarg.0
+  001a ldc.i4.m1
+  001b stfld 0x0a00003b
+  0020 ldarg.0
+  0021 ldloc.2
+  0022 ldfld 0x0a00002b
+  0027 callvirt 0x0a000040
+  002c callvirt 0x0a000041
+  0031 stfld 0x0a00003f
+  0036 ldarg.0
+  0037 ldc.i4.s -3
+  0039 stfld 0x0a00003b
+  003e br.s 0066
+  0040 ldarg.0
+  0041 ldflda 0x0a00003f
+  0046 call 0x0a000042
+  004b stloc.3
+  004c ldarg.0
+  004d ldloc.3
+  004e stfld 0x0a000043
+  0053 ldarg.0
+  0054 ldc.i4.1
+  0055 stfld 0x0a00003b
+  005a ldc.i4.1
+  005b stloc.0
+  005c leave.s 0090
+  005e ldarg.0
+  005f ldc.i4.s -3
+  0061 stfld 0x0a00003b
+  0066 ldarg.0
+  0067 ldflda 0x0a00003f
+  006c call 0x0a000044
+  0071 brtrue.s 0040
+  0073 ldarg.0
+  0074 call 0x0a00003e
+  0079 ldarg.0
+  007a ldflda 0x0a00003f
+  007f initobj 0x1b000011
+  0085 ldc.i4.0
+  0086 stloc.0
+  0087 leave.s 0090
+  0089 ldarg.0
+  008a call 0x0a000045
+  008f endfinally
+  0090 ldloc.0
+  0091 ret
+body 58 tiny maxstack 8 size 25 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldc.i4.m1
+  0002 stfld 0x0a00003b
+  0007 ldarg.0
+  0008 ldflda 0x0a00003f
+  000d constrained. 0x1b000011
+  0013 callvirt 0x0a00000e
+  0018 ret
+body 59 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a000043
+  0006 ret
+body 60 tiny maxstack 8 size 6 init 0 locals 0x00000000 clauses 0
+  0000 newobj 0x0a000046
+  0005 throw
+body 61 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a000043
+  0006 ret
+body 62 fat maxstack 2 size 55 init 1 locals 0x1100000a clauses 0
+  0000 ldarg.0
+  0001 ldfld 0x0a00003b
+  0006 ldc.i4.s -2
+  0008 bne.un.s 0022
+  000a ldarg.0
+  000b ldfld 0x0a00003d
+  0010 call 0x0a00003c
+  0015 bne.un.s 0022
+  0017 ldarg.0
+  0018 ldc.i4.0
+  0019 stfld 0x0a00003b
+  001e ldarg.0
+  001f stloc.0
+  0020 br.s 0035
+  0022 ldc.i4.0
+  0023 newobj 0x0a000033
+  0028 stloc.0
+  0029 ldloc.0
+  002a ldarg.0
+  002b ldfld 0x0a000034
+  0030 stfld 0x0a000034
+  0035 ldloc.0
+  0036 ret
+body 63 tiny maxstack 8 size 7 init 0 locals 0x00000000 clauses 0
+  0000 ldarg.0
+  0001 call 0x0a000047
+  0006 ret

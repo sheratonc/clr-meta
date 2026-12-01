@@ -1,0 +1,58 @@
+sample.exe: .NET assembly sample, Version=1.2.0.0, Culture=neutral, PublicKeyToken=929b54a689e39587
+PE
+  machine          : x86 (PE32), executable
+  CLR header       : data directory 14, RVA 0x00002008 (72 bytes, in .text)
+CLR header
+  runtime version  : 2.5
+  flags            : 0x0002000b (IL-only, 32-bit required, strong-name signed, 32-bit preferred)
+  entry point      : 0x0600001b (Sample.App.Program::Main)
+  metadata         : RVA 0x00002624 (8412 bytes)
+  resources        : -
+  strong name sig  : RVA 0x00004700 (128 bytes)
+  vtable fixups    : -
+  native header    : -
+Metadata root
+  signature        : BSJB at file offset 0x824
+  version          : v4.0.30319 (format 1.1)
+  module           : sample.exe
+  mvid             : f633bed5-67b1-4b78-b9b5-5131f48ed357
+Streams (5)
+  name           offset        size
+  #~           0x0000006c        3604
+  #Strings     0x00000e80        2896
+  #US          0x000019d0         240
+  #GUID        0x00001ac0          16
+  #Blob        0x00001ad0        1548
+Tables (#~ 2.0, heap sizes 0x00: 2-byte #Strings, 2-byte #GUID, 2-byte #Blob indexes)
+  id  table                      rows  row size
+  00  Module                        1        10
+  01  TypeRef                      60         6
+  02  TypeDef                      28        14
+  04  Field                        40         6
+  06  MethodDef                    64        14
+  08  Param                        50         6
+  09  InterfaceImpl                 7         4
+  0a  MemberRef                    72         6
+  0b  Constant                     11         6
+  0c  CustomAttribute              39         6
+  0e  DeclSecurity                  1         6
+  0f  ClassLayout                   3         8
+  10  FieldLayout                   3         6
+  11  StandAloneSig                10         2
+  12  EventMap                      1         4
+  14  Event                         1         6
+  15  PropertyMap                   7         4
+  17  Property                      9         6
+  18  MethodSemantics              12         6
+  19  MethodImpl                    7         6
+  1a  ModuleRef                     2         2
+  1b  TypeSpec                     18         2
+  1c  ImplMap                       2         8
+  1d  FieldRVA                      1         6
+  20  Assembly                      1        22
+  23  AssemblyRef                   1        20
+  29  NestedClass                   5         4
+  2a  GenericParam                 10         8
+  2b  MethodSpec                    2         4
+  2c  GenericParamConstraint        3         4
+  471 rows in 30 tables

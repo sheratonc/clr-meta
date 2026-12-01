@@ -1,0 +1,11 @@
+.method public specialname rtspecialname void .ctor(float64 radius)
+  // Sample.Circle::.ctor, token 0x06000012, RVA 0x000021e4
+  // MethodDef row 18: name #Strings[0x7dc], signature #Blob[0x40c] = 20 01 01 0d, params from Param row 12
+  // tiny header (1 byte), 14 bytes of IL
+  .maxstack 8
+  IL_0000:  ldarg.0
+  IL_0001:  call         instance void Sample.Shape::.ctor()
+  IL_0006:  ldarg.0
+  IL_0007:  ldarg.1
+  IL_0008:  stfld        float64 Sample.Circle::_radius
+  IL_000d:  ret

@@ -1,0 +1,173 @@
+# Signature blobs and how System.Reflection.Metadata decodes them, in the
+# context of tests/fixtures/sample.dll (TypeDef 9 = Sample.Point,
+# TypeRef 12 = [mscorlib]System.Object, TypeSpec 7 = int32[,], ...).
+#
+# Each line is "<kind> <hex> => <result>". The results were produced by
+#   python ci/compare.py vectors
+# which runs ci/checker (SRM's SignatureDecoder with clr-meta's type
+# provider); tests/vectors.rs checks clr-meta gives the same text, and
+# "error" where SRM throws BadImageFormatException.
+
+# Every primitive.
+type 01 => void
+type 02 => bool
+type 03 => char
+type 04 => int8
+type 05 => uint8
+type 06 => int16
+type 07 => uint16
+type 08 => int32
+type 09 => uint32
+type 0a => int64
+type 0b => uint64
+type 0c => float32
+type 0d => float64
+type 0e => string
+type 16 => typedref
+type 18 => native int
+type 19 => native uint
+type 1c => object
+
+# Element types that are not types.
+type 00 => error
+type 17 => error
+type 1a => error
+type 21 => error
+type 22 => error
+type 41 => error
+type 45 => error
+type 8001 => void
+type ff => error
+
+# class / valuetype handles: TypeDef, TypeRef, nested TypeRef, a TypeSpec
+# (not allowed here), a null row, an invalid tag, a row past the table.
+type 1224 => class Sample.Point
+type 1124 => valuetype Sample.Point
+type 1231 => class [mscorlib]System.Object
+type 1111 => valuetype [mscorlib]System.Diagnostics.DebuggableAttribute/DebuggingModes
+type 121a => error
+type 1201 => error
+type 1207 => error
+type 128190 => error
+type 12 => error
+
+# Generic instantiations.
+type 15128085010e => class [mscorlib]System.Collections.Generic.List`1<string>
+type 1512808102 0e 13 00 => class [mscorlib]System.Collections.Generic.Dictionary`2<string,!0>
+type 15118081020813 01 => valuetype [mscorlib]System.Collections.Generic.Dictionary`2<int32,!1>
+type 151224010e => class Sample.Point<string>
+type 150580850108 => error
+type 15128085 00 => error
+type 15121a0108 => error
+type 1512808501 => error
+
+# Generic parameters without a context print by number.
+type 1300 => !0
+type 1e00 => !!0
+type 137f => !127
+type 1e8100 => !!256
+
+# Arrays: C# rank 2, rank 1 without bounds, sizes, negative lower bounds,
+# more sizes or bounds than the rank, rank 0, the runtime's rank limit.
+# (SRM accepts any rank; clr-meta stops at 64, so no vector goes above.)
+type 14080200020000 => int32[,]
+type 140801 00 00 => int32[*]
+type 1408020102 00 => int32[0...1,]
+type 140802010402 04 00 => int32[2...5,]
+type 140803 01 03 02 03 0e => int32[-63...-61,7...,]
+type 1408010000 => int32[*]
+type 140801020304 00 => int32[0...2]
+type 1408010002 02 04 => int32[1...]
+type 1408000000 => int32[]
+type 14082100 00 => int32[,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,]
+type 140820 00 00 => int32[,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,]
+type 1d1d08 => int32[][]
+type 141d0e 02 00 00 => string[][,]
+
+# Pointers, byrefs, pinned, and typedref in every position.
+type 0f08 => int32*
+type 0f0f01 => void**
+type 1008 => int32&
+type 100f08 => int32*&
+type 4508 => int32 pinned
+type 451008 => int32& pinned
+type 0f16 => typedref*
+type 1016 => typedref&
+type 1d16 => typedref[]
+type 4516 => typedref pinned
+type 1416010000 => typedref[*]
+
+# Function pointers with each calling convention.
+type 1b000008 => method int32 *()
+type 1b00010108 => method void *(int32)
+type 1b2000 01 01 => method instance void *()
+type 1b6000 01 01 => method instance explicit void *()
+type 1b0101080f05 => method unmanaged cdecl int32 *(uint8*)
+type 1b020001 => method unmanaged stdcall void *()
+type 1b030001 => method unmanaged thiscall void *()
+type 1b040001 => method unmanaged fastcall void *()
+type 1b0900 01 01 => method unmanaged void *()
+type 1b05020108 41 0e => method vararg void *(int32, ..., string)
+type 1b0b0001 => error
+type 1b1001010101 => method void *(void)
+type 1b06 0108 => error
+
+# Custom modifiers: TypeRef, TypeDef and TypeSpec modifiers, nesting, on
+# pointers and byrefs, and the errors for a null modifier.
+type 1f3508 => int32 modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile)
+type 2035 08 => int32 modopt([mscorlib]System.Runtime.CompilerServices.IsVolatile)
+type 1f241008 => int32& modreq(Sample.Point)
+type 1f1a08 => int32 modreq(class [mscorlib]System.ValueType modreq([mscorlib]System.Runtime.InteropServices.UnmanagedType))
+type 1f35 20 11 08 => int32 modopt([mscorlib]System.Diagnostics.DebuggableAttribute/DebuggingModes) modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile)
+type 0f2035 08 => int32 modopt([mscorlib]System.Runtime.CompilerServices.IsVolatile)*
+type 101f35 0f 08 => int32* modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile)&
+type 1f01 08 => error
+type 1f35 => error
+
+# Field signatures.
+field 0608 => int32
+field 061f3508 => int32 modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile)
+field 0616 => typedref
+field 0008 => error
+field 0708 => error
+field 26 08 => int32
+field 06 => error
+
+# Method signatures: static, instance, explicit this, vararg call sites
+# with the sentinel in different places, generic arity, property headers.
+method 0002080808 => int32 M(int32, int32)
+method 2000 01 => instance void M()
+method 600000 => error
+method 050108 08 => vararg int32 M(int32)
+method 0502 01 08 41 0e => vararg void M(int32, ..., string)
+method 0503 01 08 41 0e 0e => vararg void M(int32, ..., string, string)
+method 0502 01 41 08 0e => vararg void M(..., int32, string)
+method 0502 01 08 0e 41 => vararg void M(int32, string)
+method 0503 01 08 41 0e 41 0e => error
+method 1001 01 1e00 => error
+method 3002 1e00 1e00 1e01 => error
+method 2800 08 => instance int32 M()
+method 0800 08 => int32 M()
+method 0600 08 => error
+method 0700 08 => error
+method 0a00 08 => error
+method 0f00 08 => error
+method 0001 10 08 1008 => int32& M(int32&)
+method 0001 01 16 => void M(typedref)
+method 00 => error
+method 0002 01 08 => error
+
+# Local variable signatures.
+locals 070208 0e => locals (int32, string)
+locals 0702 4510 08 451d 08 => locals (int32& pinned, int32[] pinned)
+locals 0701 16 => locals (typedref)
+locals 0700 => error
+locals 0601 08 => error
+locals 0702 1f35 08 0f 1031 => error
+
+# Method instantiations.
+methodspec 0a0108 => <int32>
+methodspec 0a02 0e 1124 => <string,valuetype Sample.Point>
+methodspec 0a00 => error
+methodspec 0b0108 => error
+methodspec 0a01 1300 => <!0>

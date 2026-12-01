@@ -1,0 +1,23 @@
+$ file sample.dll
+sample.dll: PE32 executable for MS Windows 4.00 (DLL), Intel i386 Mono/.Net assembly, 3 sections
+$ clr-meta -t Sample.Collections.Algorithms sample.dll
+[2mpublic abstract sealed class[0m [1mSample.Collections.Algorithms[0m : [mscorlib]System.Object
+    [2mmethod  [0m [36m0x00002402[0m  [33mpublic static[0m !!T [32mMax[0m<T>(!!T a, !!T b)
+    [2mmethod  [0m [36m0x00002418[0m  [33mpublic static[0m int32 [32mMaxOfInts[0m()
+    [2mmethod  [0m [36m0x0000242c[0m  [33mpublic static[0m int32 [32mSum[0m<T>(!!T* values, int32 count)
+
+[2m1 type, 3 methods, 0 fields[0m
+$ clr-meta --il Sample.Calculator::Add sample.dll
+[35m.method[0m [33mpublic static[0m int32 Add(int32 a, int32 b)
+[2m  // Sample.Calculator::Add, token 0x06000004, RVA 0x0000206f[0m
+[2m  // MethodDef row 4: name #Strings[0x1b5], signature #Blob[0x3dc] = 00 02 08 08 08, params from Param row 1[0m
+[2m  // tiny header (1 byte), 16 bytes of IL[0m
+  [35m.maxstack[0m 8
+  [2mIL_0000:[0m  [33mldsfld      [0m int32 Sample.Calculator::s_calls
+  [2mIL_0005:[0m  [33mldc.i4.1    [0m
+  [2mIL_0006:[0m  [33madd         [0m
+  [2mIL_0007:[0m  [33mstsfld      [0m int32 Sample.Calculator::s_calls
+  [2mIL_000c:[0m  [33mldarg.0     [0m
+  [2mIL_000d:[0m  [33mldarg.1     [0m
+  [2mIL_000e:[0m  [33madd         [0m
+  [2mIL_000f:[0m  [33mret         [0m

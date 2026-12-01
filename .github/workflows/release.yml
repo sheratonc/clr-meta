@@ -1,0 +1,59 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Fetch the annotated tag
+        # actions/checkout fetches tags as lightweight refs, which drops the
+        # tag message that --notes-from-tag reads.
+        run: git fetch --force origin "refs/tags/$GITHUB_REF_NAME:refs/tags/$GITHUB_REF_NAME"
+      - name: Create release from the tag message
+        run: gh release create "$GITHUB_REF_NAME" --title "clr-meta $GITHUB_REF_NAME" --notes-from-tag --verify-tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+  binaries:
+    needs: create
+    name: ${{ matrix.target }}
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - { target: windows-x64, os: windows-latest, triple: x86_64-pc-windows-msvc, rustflags: '-C target-feature=+crt-static' }
+          - { target: linux-x64, os: ubuntu-latest, triple: x86_64-unknown-linux-musl, rustflags: '' }
+          - { target: macos-arm64, os: macos-latest, triple: aarch64-apple-darwin, rustflags: '' }
+    steps:
+      - uses: actions/checkout@v5
+      - run: rustup update stable --no-self-update && rustup default stable && rustup target add ${{ matrix.triple }}
+      - name: Build
+        shell: bash
+        run: |
+          cargo test --release --target ${{ matrix.triple }}
+          cargo build --release --target ${{ matrix.triple }}
+        env:
+          RUSTFLAGS: ${{ matrix.rustflags }}
+      - name: Package and upload
+        shell: bash
+        run: |
+          name="clr-meta-$GITHUB_REF_NAME-${{ matrix.target }}"
+          mkdir "$name"
+          bin="target/${{ matrix.triple }}/release/clr-meta"
+          if [ -f "$bin.exe" ]; then cp "$bin.exe" "$name/"; else cp "$bin" "$name/"; fi
+          cp README.md LICENSE "$name/"
+          if [ "$RUNNER_OS" = Windows ]; then
+            7z a "$name.zip" "$name" > /dev/null && asset="$name.zip"
+          else
+            tar czf "$name.tar.gz" "$name" && asset="$name.tar.gz"
+          fi
+          gh release upload "$GITHUB_REF_NAME" "$asset"
+        env:
+          GH_TOKEN: ${{ github.token }}

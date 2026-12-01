@@ -1,0 +1,14 @@
+[2mpublic abstract sealed class[0m [1mSample.Calculator[0m : [mscorlib]System.Object
+    [2mfield   [0m [33mpublic static literal[0m float64 [32mPi[0m = [35m3.14159[0m
+    [2mfield   [0m [33mpublic static literal[0m string [32mName[0m = [35m"calc"[0m
+    [2mfield   [0m [33mprivate static[0m int32 [32ms_calls[0m
+    [2mfield   [0m [33mpublic static[0m int32 modreq([mscorlib]System.Runtime.CompilerServices.IsVolatile) [32mPending[0m
+    [2mmethod  [0m [36m0x0000206f[0m  [33mpublic static[0m int32 [32mAdd[0m(int32 a, int32 b)
+    [2mmethod  [0m [36m0x00002080[0m  [33mpublic static[0m int64 [32mScale[0m(int64 value, int32 factor)
+    [2mmethod  [0m [36m0x00002086[0m  [33mpublic static specialname[0m int32& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) [32mget_Calls[0m()
+    [2mmethod  [0m [36m0x00002090[0m  [33mpublic static[0m vararg int32 [32mSum[0m(int32 count)
+    [2mmethod  [0m [36m0x000020c5[0m  [33mpublic static[0m int32 [32mSumOfThree[0m()
+    [2mmethod  [0m [36m0x000020d0[0m  [33mpublic static[0m string [32mClassify[0m(int32 n)
+    [2mproperty[0m int32& modreq([mscorlib]System.Runtime.InteropServices.InAttribute) [32mCalls[0m [2m{ get }[0m
+
+[2m1 type, 6 methods, 4 fields[0m

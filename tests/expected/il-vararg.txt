@@ -1,0 +1,11 @@
+.method public static int32 SumOfThree()
+  // Sample.Calculator::SumOfThree, token 0x06000008, RVA 0x000020c5
+  // MethodDef row 8: name #Strings[0x26f], signature #Blob[0x1b7] = 00 00 08, params from Param row 7
+  // tiny header (1 byte), 10 bytes of IL
+  .maxstack 8
+  IL_0000:  ldc.i4.3
+  IL_0001:  ldc.i4.1
+  IL_0002:  ldc.i4.2
+  IL_0003:  ldc.i4.3
+  IL_0004:  call         vararg int32 Sample.Calculator::Sum(int32, ..., int32, int32, int32)
+  IL_0009:  ret
